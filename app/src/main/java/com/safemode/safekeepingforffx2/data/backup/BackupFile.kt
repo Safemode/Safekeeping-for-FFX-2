@@ -1,0 +1,207 @@
+package com.safemode.safekeepingforffx2.data.backup
+
+import com.safemode.safekeepingforffx2.data.SFFX2_EXTENSION
+import com.squareup.moshi.JsonClass
+import com.squareup.moshi.Moshi
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import java.util.TimeZone
+
+/**
+ * Identifies the file as one of ours. A restore checks this before anything else, so pointing the
+ * picker at an unrelated .json fails with a clear message instead of a half-applied import.
+ */
+const val BACKUP_FORMAT = "safekeeping-for-ffx-2-backup"
+
+/**
+ * The format version written today. Bump it only when the shape changes in a way an older app
+ * could not read; adding an optional section does not need a bump, because a missing section
+ * decodes as empty.
+ */
+const val BACKUP_VERSION = 1
+
+/** Versions [BackupCodec.decode] will read. */
+private val SUPPORTED_BACKUP_VERSIONS = setOf(1)
+
+/** A line for whoever opens the file as text, saying what it is and where it goes back in. */
+const val BACKUP_ABOUT = "A full Safekeeping for FFX-2 backup: every list, favorite and setting. " +
+    "Restore it from Settings, under Your data, or open the file with Safekeeping."
+
+/**
+ * Everything the player has done, as one plain-JSON document: their settings, every checklist tick
+ * and every star.
+ *
+ * Rows are carried close to how the database stores them, because a restore has to reproduce the state
+ * exactly. Reference data is never included: the lists ship with the app, so a backup only holds what
+ * the player themselves produced. That also keeps the file small and readable enough to inspect.
+ */
+@JsonClass(generateAdapter = true)
+data class BackupFile(
+    /** Always [BACKUP_FORMAT] on a file we wrote. */
+    val format: String = BACKUP_FORMAT,
+    /** Always [BACKUP_ABOUT] on a file we write. Informational, like the app version below. */
+    val about: String? = BACKUP_ABOUT,
+    val version: Int = BACKUP_VERSION,
+    /** Which app build produced the file. Informational - a restore never refuses on these. */
+    val appVersion: String? = null,
+    val appVersionCode: Int? = null,
+    /** ISO-8601 UTC, e.g. `2026-07-24T14:32:10Z`. Informational, same as the app version. */
+    val createdAt: String? = null,
+    val settings: BackupSettings? = null,
+    val checklists: List<BackupChecklistEntry> = emptyList(),
+    val favorites: List<BackupFavorite> = emptyList()
+) {
+    /** How many rows of each kind, for the "restored X, Y, Z" confirmation. */
+    val counts: BackupCounts
+        get() = BackupCounts(
+            checkedItems = checklists.count { it.isChecked },
+            favorites = favorites.size
+        )
+}
+
+/**
+ * The Settings screen's own choices. Stored by enum *name* rather than ordinal, exactly as
+ * DataStore holds them, so reordering an enum in a later release cannot silently change what a
+ * restore applies. Every field is nullable: a file missing one leaves that setting alone.
+ */
+@JsonClass(generateAdapter = true)
+data class BackupSettings(
+    val gameVersion: String? = null,
+    val storyPath: String? = null,
+    val theme: String? = null,
+    val showHelp: Boolean? = null,
+    /**
+     * Which order each checklist was last read in, keyed by category id. A map rather than a field
+     * per list, because the set of categories is reference data that changes between releases - a
+     * category this build doesn't have simply isn't applied.
+     */
+    val checklistSorts: Map<String, String> = emptyMap(),
+    /**
+     * The order of the Home progress cards, as route ids, and which of them are hidden. Both are
+     * null in a file written before the feature existed, which reads as "leave Home alone"; present
+     * (empty list included) they are applied verbatim. Unknown route ids are ignored on restore.
+     */
+    val homeOrder: List<String>? = null,
+    val homeHidden: List<String>? = null,
+    /**
+     * Which lists hide what has been found, keyed by list id. A map for the same reason as
+     * [checklistSorts]; a file from before the option existed has none, which leaves every list as
+     * it is.
+     */
+    val hideFound: Map<String, Boolean> = emptyMap()
+)
+
+/**
+ * A starred item, as the pair that identifies it. Nothing about the item itself is carried: a
+ * restore looks it back up in whichever list owns it, so a favorite always shows current text, and
+ * one naming an item this build doesn't have is simply not applied.
+ */
+@JsonClass(generateAdapter = true)
+data class BackupFavorite(
+    val categoryId: String,
+    val itemId: String,
+    /** When it was starred. Orders favorites within a list. */
+    val createdAt: Long = 0
+)
+
+@JsonClass(generateAdapter = true)
+data class BackupChecklistEntry(
+    val categoryId: String,
+    val itemId: String,
+    val isChecked: Boolean,
+    val updatedAt: Long = 0
+)
+
+/** Row counts for a summary message. */
+data class BackupCounts(
+    val checkedItems: Int,
+    val favorites: Int,
+    /**
+     * False when a restore put the progress back but couldn't write the backup's settings, which
+     * then stay as they were. Always true for a backup being written.
+     */
+    val settingsRestored: Boolean = true
+) {
+    val isEmpty: Boolean
+        get() = checkedItems == 0 && favorites == 0
+}
+
+/**
+ * Reads and writes [BackupFile] as indented JSON. Indented on purpose: a backup is a file the
+ * player keeps, and being able to open it in any text editor is worth the extra bytes.
+ *
+ * This is plain Kotlin with no Android dependency, so the format is unit-testable without a device.
+ */
+object BackupCodec {
+
+    private val adapter = Moshi.Builder().build()
+        .adapter(BackupFile::class.java)
+        .indent("  ")
+
+    fun encode(backup: BackupFile): String = adapter.toJson(backup)
+
+    /**
+     * Strict about the envelope: a file that isn't ours, or
+     * is from a format version this app doesn't know, is refused outright rather than partly applied.
+     * The failure message is written to be shown to the player as-is.
+     */
+    fun decode(text: String): Result<BackupFile> {
+        // Checked on the raw text, not on the decoded file: [BackupFile.format] defaults to
+        // [BACKUP_FORMAT] so a backup being written always carries it, which would let any JSON
+        // without the field - another app's file - decode as an empty backup and wipe everything on
+        // restore.
+        if (!isBackup(text)) {
+            return Result.failure(
+                IllegalArgumentException("That file isn't a Safekeeping for FFX-2 backup.")
+            )
+        }
+        val backup = runCatching { adapter.fromJson(text.trim()) }.getOrNull()
+            ?: return Result.failure(IllegalArgumentException("That backup is damaged and can't be read."))
+        if (backup.version !in SUPPORTED_BACKUP_VERSIONS) {
+            return Result.failure(
+                IllegalArgumentException(
+                    "That backup was made by a newer version of the app and can't be read."
+                )
+            )
+        }
+        return Result.success(backup)
+    }
+
+    /**
+     * Whether [text] is a backup at all, judged by its [BACKUP_FORMAT] header alone. A backup that
+     * can't be restored still counts, so the restore can say why.
+     */
+    fun isBackup(text: String): Boolean =
+        runCatching { headerAdapter.fromJson(text.trim())?.format == BACKUP_FORMAT }.getOrDefault(false)
+
+    private val headerAdapter = Moshi.Builder().build().adapter(BackupHeader::class.java)
+}
+
+/** Just the part of a [BackupFile] that says what it is. */
+@JsonClass(generateAdapter = true)
+internal data class BackupHeader(val format: String? = null)
+
+/**
+ * A backup file opened with the app from outside it, waiting in Settings for the player to confirm
+ * the restore. Held as text, already read: the app's access to the file may not outlast the visit.
+ */
+data class IncomingBackup(val fileName: String?, val text: String)
+
+/**
+ * The suggested filename for a backup: app name, then the date, then the time - e.g.
+ * `safekeeping-for-ffx-2-backup-2026-07-24-1432.sffx2`. The date is what the player will scan the
+ * folder by; the time is there so two backups on one day don't collide or need a "(1)" suffix.
+ *
+ * Local time on purpose, since the name is read by a person, not parsed.
+ */
+fun backupFileName(now: Date = Date()): String {
+    val stamp = SimpleDateFormat("yyyy-MM-dd-HHmm", Locale.US).format(now)
+    return "safekeeping-for-ffx-2-backup-$stamp.$SFFX2_EXTENSION"
+}
+
+/** The `createdAt` stamp inside the file: ISO-8601 UTC, so it sorts and parses anywhere. */
+fun backupTimestamp(now: Date = Date()): String =
+    SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US)
+        .apply { timeZone = TimeZone.getTimeZone("UTC") }
+        .format(now)

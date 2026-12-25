@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".Ffx2Application"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SafekeepingForFFX2">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.SafekeepingForFFX2"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!--
+                A .sffx2 backup. The app writes them with its own type, which mail, chat and cloud
+                apps keep, so one tapped there comes back by type. Keep the type in step with
+                SFFX2_MIME.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="content" />
+                <data android:mimeType="application/vnd.safekeepingforffx2+json" />
+            </intent-filter>
+            <!--
+                A .sffx2 file opened from a file manager. Android doesn't know the extension, so the
+                file arrives typed as binary data, and from Downloads usually by an id with no name in
+                it, so any binary file is taken: MainActivity checks the file's name before reading
+                it and turns away anything that isn't .sffx2.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="content" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <!--
+                The same file sent as any type, or untyped, matched on the name in the path where
+                there is one. pathPattern can't backtrack, so a path with dots before the extension
+                needs a pattern with as many dots.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\..*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.sffx2" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:pathPattern=".*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\..*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.sffx2" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.sffx2" />
+            </intent-filter>
+            <!-- A .sffx2 file shared to the app from the share sheet. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:mimeType="application/vnd.safekeepingforffx2+json" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

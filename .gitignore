@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+build/
+.kotlin/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.aab
+*.apk
+output-metadata.json
+/app/release/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Zipped R8 mappings, one per release build. Keep a backup of this folder.
+/release-mappings/
+
+*.log
+*.hprof
+.DS_Store
+
+# Android profiling and generated resources
+render.experimental.xml
+
+# Secrets and service config
+google-services.json
+keystore.properties
+.env
+
+# Claude Code's per-machine settings
+.claude/settings.local.json
