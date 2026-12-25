@@ -91,7 +91,7 @@ fun Ffx2NavHost(
                 categories = checklistDestinations.map { it.category }
                     .filter { it.trackProgress && it.showOnHome },
                 // Search covers every category, including the ones with no card on Home.
-                searchCategories = checklistDestinations.map { it.category },
+                searchCategories = AllLists.searchCategories,
                 // The drawer's own order, so an untouched Home and the Reset button both match the
                 // sidebar. Routes with no Home card are ignored when it's applied.
                 defaultHomeOrder = drawerDestinations.map { it.route },
@@ -118,7 +118,7 @@ fun Ffx2NavHost(
 
         composable(Ffx2Destination.MissablesTimeline.route) {
             MissablesTimelineScreen(
-                categories = AllLists.categories,
+                categories = AllLists.timelineCategories,
                 // Keeps the timeline on the stack, the same as Favorites: it is a worklist you open
                 // an item from and come back to, not a jump that flattens the app.
                 onOpen = { categoryId, itemId ->

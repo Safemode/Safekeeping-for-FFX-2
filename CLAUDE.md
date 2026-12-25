@@ -33,6 +33,7 @@ counts all follow from that.
   progress would be orphaned - don't just delete the line.
 - `StoryCompletion` carries what each scene is worth in tenths of a percent. The totals must stay at
   exactly 100.0% (Youth League) and 99.4% (New Yevon); `StoryCompletionTest` checks this per chapter.
+- `Walkthrough` repeats facts from the other lists. If one of them is corrected, check its steps too.
 - Entries only the International / HD version has set `requiresInternational`. Anything that shows or
   counts a list goes through `ChecklistCategory.forPlaythrough` so totals agree everywhere.
 - Check game facts against a reliable guide. Write descriptions in our own words, never copied text.

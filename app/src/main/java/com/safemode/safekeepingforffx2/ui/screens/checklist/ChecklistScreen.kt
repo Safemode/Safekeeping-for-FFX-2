@@ -125,7 +125,7 @@ fun ChecklistScreen(
         if (state.isLoading || savedOpenSections != null) return@LaunchedEffect
         savedOpenSections = listOfNotNull(
             state.sections.values.firstOrNull { !it.isComplete }?.title
-                ?.takeIf { state.tenths != null && focusItemId == null }
+                ?.takeIf { (state.tenths != null || category.isWalkthrough) && focusItemId == null }
         )
     }
 

@@ -49,7 +49,7 @@ class MissablesTimelineTest {
 
     @Test
     fun `everything the app flags has a place in the story`() {
-        val unstaged = AllLists.categories.flatMap { it.items }
+        val unstaged = AllLists.timelineCategories.flatMap { it.items }
             .filter { it.caution != null && it.storyStage == null }
         assertEquals(emptyList<Any>(), unstaged)
     }
@@ -57,7 +57,7 @@ class MissablesTimelineTest {
     @Test
     fun `the real lists put something on the timeline in every chapter`() {
         val stages = buildTimelineStages(
-            AllLists.categories.flatMap { category ->
+            AllLists.timelineCategories.flatMap { category ->
                 category.items.map { TimelineItem(category.id, category.label, it.toChecklistItem(false)) }
             },
             StoryPath.YOUTH_LEAGUE

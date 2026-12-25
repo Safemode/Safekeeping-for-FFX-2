@@ -6,6 +6,9 @@ No ads, no account and no internet access.
 
 ## What it tracks
 
+**Walkthrough**
+- The whole game step by step, in an order that reaches 100%: where to go, who to talk to, what to answer, bosses and treasure. It follows the side you chose and opens at the first stop you haven't finished.
+
 **100% Completion**
 - Story Completion - every scene that adds to the percentage, in an order that never locks anything out, with what your save file should read after each stop. Switch between the Youth League and New Yevon sides.
 - Episode Completes - all 15 locations in Chapter 5, and what each one needs.

@@ -18,12 +18,12 @@ class DrawerLayoutTest {
     private fun labelsIn(groupId: String) = groups.single { it.id == groupId }.destinations.map { it.label }
 
     @Test
-    fun `Home, Favorites and the Missables Timeline sit ungrouped at the top`() {
+    fun `Home, the walkthrough and the cross-cutting views sit ungrouped at the top`() {
         assertEquals(
-            listOf(Ffx2Destination.Home, Ffx2Destination.Favorites, Ffx2Destination.MissablesTimeline),
-            drawerLayout.filterIsInstance<DrawerEntry.Single>().map { it.destination }
+            listOf("Home", "Walkthrough", "Favorites", "Missables Timeline"),
+            drawerLayout.filterIsInstance<DrawerEntry.Single>().map { it.destination.label }
         )
-        assertTrue(drawerLayout.take(3).all { it is DrawerEntry.Single })
+        assertTrue(drawerLayout.take(4).all { it is DrawerEntry.Single })
     }
 
     @Test

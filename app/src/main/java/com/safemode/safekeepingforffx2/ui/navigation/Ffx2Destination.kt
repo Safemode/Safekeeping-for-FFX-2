@@ -17,6 +17,7 @@ import androidx.compose.material.icons.filled.Handyman
 import androidx.compose.material.icons.filled.HistoryEdu
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Inventory2
+import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.MilitaryTech
 import androidx.compose.material.icons.filled.Movie
 import androidx.compose.material.icons.filled.Pets
@@ -46,6 +47,7 @@ import com.safemode.safekeepingforffx2.data.reference.KeyItems
 import com.safemode.safekeepingforffx2.data.reference.SideQuests
 import com.safemode.safekeepingforffx2.data.reference.StoryCompletion
 import com.safemode.safekeepingforffx2.data.reference.Trophies
+import com.safemode.safekeepingforffx2.data.reference.Walkthrough
 
 /**
  * Everything the drawer needs to know about a screen.
@@ -99,11 +101,12 @@ sealed interface DrawerEntry {
 }
 
 /**
- * The main body of the drawer, grouped by game system. The cross-cutting views that draw on every
- * list stay ungrouped at the top; everything else sits in a group that starts collapsed.
+ * The main body of the drawer, grouped by game system. The walkthrough and the cross-cutting views
+ * that draw on every list stay ungrouped at the top; everything else sits in a group that starts collapsed.
  */
 val drawerLayout: List<DrawerEntry> = listOf(
     DrawerEntry.Single(Ffx2Destination.Home),
+    DrawerEntry.Single(Ffx2Destination.Checklist(Walkthrough.category, Icons.Filled.Map)),
     DrawerEntry.Single(Ffx2Destination.Favorites),
     DrawerEntry.Single(Ffx2Destination.MissablesTimeline),
     DrawerEntry.Group(
@@ -186,6 +189,12 @@ object AllLists {
     val categories: List<ChecklistCategory> = drawerDestinations
         .filterIsInstance<Ffx2Destination.Checklist>()
         .map { it.category }
+
+    /** What the Missables Timeline draws on. See [ChecklistCategory.isWalkthrough]. */
+    val timelineCategories: List<ChecklistCategory> = categories.filterNot { it.isWalkthrough }
+
+    /** Every list in the order a search shows its matches. See [ChecklistCategory.isWalkthrough]. */
+    val searchCategories: List<ChecklistCategory> = categories.sortedBy { it.isWalkthrough }
 }
 
 /**

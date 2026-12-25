@@ -20,3 +20,4 @@ key_items
 side_quests
 story_completion
 trophies
+walkthrough

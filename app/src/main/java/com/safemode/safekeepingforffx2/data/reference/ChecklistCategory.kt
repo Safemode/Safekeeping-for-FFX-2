@@ -45,6 +45,11 @@ data class ChecklistCategory(
      * group is done. A search, or a link to one entry, opens whatever it needs to.
      */
     val collapsible: Boolean = false,
+    /**
+     * True for the walkthrough. Its steps point at things the other lists already track, so it opens
+     * at the first unfinished stop, stays off the Missables Timeline and comes last in a search.
+     */
+    val isWalkthrough: Boolean = false,
     /** A line of its own under some group headers, keyed by [ReferenceItem.section]. */
     val sectionNotes: Map<String, String> = emptyMap()
 ) {

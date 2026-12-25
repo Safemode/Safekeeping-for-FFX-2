@@ -137,7 +137,7 @@ object EpisodeCompletes {
             id = "episode_mushroom",
             title = "Mushroom Rock Road",
             location = "Chapter 5",
-            detail = "Win the Youth League tournament on the road.",
+            detail = "Win the Youth League tournament on the road. With New Yevon there is no tournament, so walk up to headquarters.",
             caution = Caution.Missable,
             storyStage = StoryStage.CH5_MUSHROOM
         )
