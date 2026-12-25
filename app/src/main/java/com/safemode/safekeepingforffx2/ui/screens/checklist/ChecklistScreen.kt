@@ -111,6 +111,7 @@ fun ChecklistScreen(
     )
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val query by viewModel.query.collectAsStateWithLifecycle()
 
     var showResetDialog by rememberSaveable { mutableStateOf(false) }
     val listState = rememberLazyListState()
@@ -321,7 +322,7 @@ fun ChecklistScreen(
             // relies on to land on the right row.
             item(key = "search") {
                 SearchField(
-                    query = state.query,
+                    query = query,
                     onQueryChange = viewModel::setQuery,
                     placeholder = "Search ${category.label}"
                 )

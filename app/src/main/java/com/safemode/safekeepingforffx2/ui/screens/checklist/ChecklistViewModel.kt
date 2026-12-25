@@ -20,6 +20,7 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.flatMapLatest
@@ -71,6 +72,7 @@ data class ChecklistUiState(
     val hideFound: Boolean = false,
     /** How many found items matching the search are out of view because of [hideFound]. */
     val hiddenCount: Int = 0,
+    /** The search [visibleItems] was built from, which can trail the field by a moment. */
     val query: String = "",
     val foundCount: Int = 0,
     val totalCount: Int = 0,
@@ -118,6 +120,13 @@ class ChecklistViewModel(
 ) : ViewModel() {
 
     private val _query = MutableStateFlow("")
+
+    /**
+     * What the search field shows. The field reads this and not [ChecklistUiState.query], which only
+     * changes once the list has been rebuilt: a key pressed in between would be typed over the old
+     * text, dropping or reordering letters.
+     */
+    val query = _query.asStateFlow()
 
     /** Whose progress is on screen. Only ever read for a [ChecklistCategory.perCharacter] list. */
     private val character = characterMemory.forCategory(category.id)
