@@ -133,7 +133,7 @@ object Dresspheres {
             id = "dressphere_mascot",
             title = "Mascot",
             location = "Celsius",
-            detail = "Get Episode Complete in all 15 Chapter 5 locations, and don't leave Zanarkand for last. Rin must not name himself in the Highroad case. The strongest all-rounder. Each girl has her own ability list.",
+            detail = "Get Episode Complete in all 15 Chapter 5 locations, and don't leave Zanarkand for last. Rin must not name himself in the Highroad case. In the International and HD versions, winning the Youth League Tournament once in the Fiend Arena gives it too. The strongest all-rounder. Each girl has her own ability list.",
             caution = Caution.Missable,
             storyStage = StoryStage.CH5_MUSHROOM
         ),

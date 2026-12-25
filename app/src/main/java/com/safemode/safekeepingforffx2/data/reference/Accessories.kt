@@ -31,7 +31,7 @@ object Accessories {
             id = "accessory_titanium_bangle",
             title = "Titanium Bangle",
             location = "Chest, Shop, Drop, Steal, Prize",
-            detail = "Max HP +40%. Chest: Mi'ihen Highroad (Ch. 5). Shop: Mi'ihen Highroad (Ch. 3, 5), 3,000 gil; Calm Lands (Ch. 3, 5), 3,000 gil; Zanarkand Dome (Ch. 3), 3,000 gil; Open Air, Inc., 2,500 credits. Drop: Shell Shocker. Steal: Shell Shocker (Fiend Arena). Prize: Level 4 chocobo to Kilika; Standard Cup (Fiend Arena).",
+            detail = "Max HP +40%. Chest: Mi'ihen Highroad (Ch. 5). Shop: Mi'ihen Highroad (Ch. 3, 5), 3,000 gil; Calm Lands (Ch. 3, 5), 3,000 gil; Zanarkand Dome (Ch. 3), 3,000 gil; Open Air, Inc., 2,500 credits. Drop: Shell Shocker. Steal: Shell Shocker (Fiend Arena). Prize: Level 4 chocobo to Kilika; Standard Cup (Fiend Arena); Gunner's Gauntlet.",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -52,21 +52,21 @@ object Accessories {
             id = "accessory_silver_bracer",
             title = "Silver Bracer",
             location = "Chest, Shop, Drop, Steal, Prize",
-            detail = "Max MP +40%. Chest: Macalania Woods (Ch. 2); Mi'ihen Highroad (Ch. 3). Shop: Mi'ihen Highroad (Ch. 1, 2), 500 gil; Calm Lands (Ch. 1, 2), 500 gil; Zanarkand Dome (Ch. 1, 2), 500 gil. Drop: Logos (Djose Highroad). Steal: Leblanc. Prize: Level 2 chocobo to Mi'ihen Highroad; Gunner's Gauntlet; Standard Cup (Fiend Arena).",
+            detail = "Max MP +40%. Chest: Macalania Woods (Ch. 2); Mi'ihen Highroad (Ch. 3). Shop: Mi'ihen Highroad (Ch. 1, 2), 500 gil; Calm Lands (Ch. 1, 2), 500 gil; Zanarkand Dome (Ch. 1, 2), 500 gil. Drop: Logos (Djose Highroad). Steal: Leblanc. Prize: Level 2 chocobo to Mi'ihen Highroad; Gunner's Gauntlet; Standard Cup (Fiend Arena); Tower Calibration (Thunder Plains).",
             section = "Stat boosts"
         ),
         ReferenceItem(
             id = "accessory_gold_bracer",
             title = "Gold Bracer",
             location = "Chest, Shop, Prize",
-            detail = "Max MP +60%. Chest: Macalania Woods (Ch. 3). Shop: Mi'ihen Highroad (Ch. 3, 5), 4,000 gil; Calm Lands (Ch. 3, 5), 4,000 gil; Zanarkand Dome (Ch. 3), 4,000 gil; Open Air, Inc., 2,500 credits. Prize: Level 3 chocobo to Mi'ihen Highroad; Blitzball; Standard Cup: Hard (Fiend Arena).",
+            detail = "Max MP +60%. Chest: Macalania Woods (Ch. 3). Shop: Mi'ihen Highroad (Ch. 3, 5), 4,000 gil; Calm Lands (Ch. 3, 5), 4,000 gil; Zanarkand Dome (Ch. 3), 4,000 gil; Open Air, Inc., 2,500 credits. Prize: Level 3 chocobo to Mi'ihen Highroad; Blitzball; Standard Cup: Hard (Fiend Arena); Tower Calibration (Thunder Plains).",
             section = "Stat boosts"
         ),
         ReferenceItem(
             id = "accessory_rune_bracer",
             title = "Rune Bracer",
             location = "Chest, Drop, Steal, Bribe, Prize",
-            detail = "Max MP +100%. Chest: Macalania Woods (Ch. 5); Ruin Depths. Drop: Ultima Weapon. Steal: Black Elemental. Bribe: Flan Blanco (Oversoul). Prize: Level 4 chocobo to Mi'ihen Highroad; Aeon Cup (Fiend Arena).",
+            detail = "Max MP +100%. Chest: Macalania Woods (Ch. 5); Ruin Depths; Flan Azabache Fiend Tale. Drop: Ultima Weapon. Steal: Black Elemental. Bribe: Flan Blanco (Oversoul). Prize: Level 4 chocobo to Mi'ihen Highroad; Aeon Cup (Fiend Arena).",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -86,8 +86,8 @@ object Accessories {
         ReferenceItem(
             id = "accessory_hyper_wrist",
             title = "Hyper Wrist",
-            location = "Chest, Shop, Drop, Also",
-            detail = "Strength +30. Chest: Djose Temple (Ch. 5); Thunder Plains - New Cave (Ch. 5). Shop: Open Air, Inc., 5,000 credits. Drop: YSLS-Zero (Oversoul); Gug (Oversoul). Also: Tower Calibration (Thunder Plains); Blitzball.",
+            location = "Chest, Shop, Drop, Prize",
+            detail = "Strength +30. Chest: Djose Temple (Ch. 5); Thunder Plains - New Cave (Ch. 5). Shop: Open Air, Inc., 5,000 credits. Drop: YSLS-Zero (Oversoul); Gug (Oversoul). Prize: Tower Calibration (Thunder Plains); Blitzball; Standard Cup: Hard (Fiend Arena).",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -101,7 +101,7 @@ object Accessories {
             id = "accessory_kaiser_knuckles",
             title = "Kaiser Knuckles",
             location = "Chest, Drop, Bribe, Prize",
-            detail = "Strength +50. Chest: Guadosalam - Tobli Productions (Ch. 5); get an Episode Complete in Moonflow and Guadosalam; Gigas Fiend Tale. Drop: Gippal. Bribe: Gigas (Oversoul); Gug; Anything Eater (Oversoul). Prize: Aeon Cup (Fiend Arena).",
+            detail = "Strength +50. Chest: Guadosalam - Tobli Productions (Ch. 5, needs Episode Complete in Moonflow and Guadosalam); Gigas Fiend Tale. Drop: Gippal. Bribe: Gigas (Oversoul); Gug; Anything Eater (Oversoul). Prize: Aeon Cup (Fiend Arena).",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -142,8 +142,8 @@ object Accessories {
         ReferenceItem(
             id = "accessory_talisman",
             title = "Talisman",
-            location = "Drop, Steal, Bribe, Prize",
-            detail = "Magic +30. Drop: Azi Dahaka; Guardian Beast (Fiend Arena). Steal: Azi Dahaka (Oversoul). Bribe: League Mage. Prize: Tower Calibration (Thunder Plains); Blitzball; Standard Cup: Hard (Fiend Arena).",
+            location = "Chest, Drop, Steal, Bribe, Prize",
+            detail = "Magic +30. Chest: Thunder Plains - New Cave (Ch. 5). Drop: Azi Dahaka; Guardian Beast (Fiend Arena). Steal: Azi Dahaka (Oversoul). Bribe: League Mage. Prize: Tower Calibration (Thunder Plains); Blitzball; Standard Cup: Hard (Fiend Arena).",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -157,7 +157,7 @@ object Accessories {
             id = "accessory_crystal_ball",
             title = "Crystal Ball",
             location = "Chest, Drop, Bribe, Prize",
-            detail = "Magic +50. Chest: Guadosalam - Tobli Productions (Ch. 5); Episode Concluded in Moonflow and Mt. Gagazet; Zu Fiend Tale. Drop: Baralai (Den of Woe); Chac (Oversoul). Bribe: Dark Elemental (Oversoul); Seymour (Fiend Arena). Prize: Aeon Cup (Fiend Arena).",
+            detail = "Magic +50. Chest: Guadosalam - Tobli Productions (Ch. 5, needs Episode Concluded in Moonflow and Mt. Gagazet); Zu Fiend Tale. Drop: Baralai (Den of Woe); Chac (Oversoul). Bribe: Dark Elemental (Oversoul); Seymour (Fiend Arena). Prize: Aeon Cup (Fiend Arena).",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -206,21 +206,21 @@ object Accessories {
             id = "accessory_champion_belt",
             title = "Champion Belt",
             location = "Drop, Bribe, Prize",
-            detail = "Strength +40, Defense +40. Drop: King VERMIN! (Oversoul); Paine; Yaibal (Fiend Arena). Bribe: Gigas (9,160 Gil x1). Prize: Tower Calibration (Thunder Plains); Chocobo Cup (Fiend Arena).",
+            detail = "Strength +40, Defense +40. Drop: King VERMIN! (Oversoul); Paine; Yaibal (Fiend Arena). Bribe: Gigas. Prize: Tower Calibration (Thunder Plains); Chocobo Cup (Fiend Arena).",
             section = "Stat boosts"
         ),
         ReferenceItem(
             id = "accessory_tiara",
             title = "Tiara",
-            location = "Shop, Steal",
-            detail = "Magic +5, Magic Defense +5. Shop: Mi'ihen Highroad (Ch. 1, 2), 2,500 gil. Steal: Leblanc (Floating Ruins).",
+            location = "Shop, Steal, Gift",
+            detail = "Magic +5, Magic Defense +5. Shop: Mi'ihen Highroad (Ch. 1, 2), 2,500 gil. Steal: Leblanc (Floating Ruins). Gift: Talk to Baralai again on the second level of New Yevon HQ in Bevelle (Ch. 1).",
             section = "Stat boosts"
         ),
         ReferenceItem(
             id = "accessory_circlet",
             title = "Circlet",
-            location = "Chest, Shop, Drop, Steal",
-            detail = "Magic +10, Magic Defense +10. Chest: Mi'ihen Highroad (Ch. 1). Shop: Mi'ihen Highroad (Ch. 3, 5), 4,000 gil. Drop: Behemoth; Lucil. Steal: Behemoth (Oversoul).",
+            location = "Chest, Shop, Drop, Steal, Prize",
+            detail = "Magic +10, Magic Defense +10. Chest: Mi'ihen Highroad (Ch. 1). Shop: Mi'ihen Highroad (Ch. 3, 5), 4,000 gil. Drop: Behemoth; Lucil. Steal: Behemoth (Oversoul). Prize: Moonflow (Ch. 1), for losing none of the luggage.",
             section = "Stat boosts"
         ),
         ReferenceItem(
@@ -269,7 +269,7 @@ object Accessories {
             id = "accessory_crimson_ring",
             title = "Crimson Ring",
             location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Fire damage heals, gives Firaga, Magic +10. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Volcano (Oversoul); Zalamander; Salamander (Fiend Arena). Steal: Zu (Oversoul); Balivarha (Oversoul); Ifrit (Fiend Arena). Bribe: Flan Rojo (Oversoul); Nashorn (Oversoul); Balivarha; Balivarha (Fiend Arena); Lesser Drake (Oversoul); Volcano; Zalamander; Flame Dragon (Oversoul). Prize: Tower Calibration (Thunder Plains); Blitzball; Level 2 chocobo to Bikanel.",
+            detail = "Fire damage heals, gives Firaga, Magic +10. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Volcano (Oversoul); Zalamander; Salamander (Fiend Arena). Steal: Zu (Oversoul); Balivarha (Oversoul); Ifrit (Fiend Arena). Bribe: Flan Rojo (Oversoul); Nashorn (Oversoul); Balivarha; Balivarha (Fiend Arena); Lesser Drake (Oversoul); Volcano; Zalamander; Flame Dragon (Oversoul). Prize: Tower Calibration (Thunder Plains); Blitzball; Level 2 chocobo to Bikanel; Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
@@ -297,7 +297,7 @@ object Accessories {
             id = "accessory_snow_ring",
             title = "Snow Ring",
             location = "Chest, Shop, Drop, Steal, Bribe, Prize",
-            detail = "Ice damage heals, gives Blizzaga, Magic +10. Chest: Macalania Woods (Ch. 5). Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Insect Matriarch (Fiend Arena). Steal: Shiva. Bribe: Spine Drake (Oversoul); Spine Drake (Fiend Arena). Prize: Tower Calibration (Thunder Plains); Blitzball; Level 2 chocobo to Mt. Gagazet.",
+            detail = "Ice damage heals, gives Blizzaga, Magic +10. Chest: Macalania Woods (Ch. 5). Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Insect Matriarch (Fiend Arena). Steal: Shiva. Bribe: Spine Drake (Oversoul); Spine Drake (Fiend Arena). Prize: Tower Calibration (Thunder Plains); Blitzball; Level 2 chocobo to Mt. Gagazet; Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
@@ -325,7 +325,7 @@ object Accessories {
             id = "accessory_ochre_ring",
             title = "Ochre Ring",
             location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Lightning damage heals, gives Thundaga, Magic +10. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Humbaba (Oversoul). Steal: Ixion (Fiend Arena). Bribe: Bolt Drake (Oversoul); Behemoth (Oversoul). Prize: Tower Calibration (Thunder Plains); Level 2 chocobo to Thunder Plains.",
+            detail = "Lightning damage heals, gives Thundaga, Magic +10. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Humbaba (Oversoul). Steal: Ixion (Fiend Arena). Bribe: Bolt Drake (Oversoul); Behemoth (Oversoul). Prize: Tower Calibration (Thunder Plains); Level 2 chocobo to Thunder Plains; Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
@@ -353,21 +353,21 @@ object Accessories {
             id = "accessory_cerulean_ring",
             title = "Cerulean Ring",
             location = "Chest, Shop, Drop, Bribe, Prize",
-            detail = "Water damage heals, gives Waterga, Magic +10. Chest: Northwest Calm Lands (Ch. 5). Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Amorphous Gel (Oversoul); Protean Gel (Oversoul); Critical Bug (Fiend Arena). Bribe: Xiphactinus (Oversoul); Dinictus; Tentacles; Tentacles (Fiend Arena); Amorphous Gel (Oversoul); Sahagin Chief. Prize: Tower Calibration (Thunder Plains); Level 2 chocobo to Mushroom Rock Road.",
+            detail = "Water damage heals, gives Waterga, Magic +10. Chest: Northwest Calm Lands (Ch. 5). Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Amorphous Gel (Oversoul); Protean Gel (Oversoul); Critical Bug (Fiend Arena). Bribe: Xiphactinus (Oversoul); Dinictus; Tentacles; Tentacles (Fiend Arena); Amorphous Gel (Oversoul); Sahagin Chief. Prize: Tower Calibration (Thunder Plains); Level 2 chocobo to Mushroom Rock Road; Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
             id = "accessory_black_ring",
             title = "Black Ring",
-            location = "Chest, Drop, Bribe",
-            detail = "Immune to Gravity, gives Demi, HP +10%, MP +10%. Chest: Fiend Haunt (Ch. 4). Drop: Stalwart (Oversoul); Shell Shocker; Lich. Bribe: Sand Worm; Stalwart (Oversoul); Stalwart (Fiend Arena); Shell Shocker; Shell Shocker (Fiend Arena).",
+            location = "Chest, Drop, Bribe, Prize",
+            detail = "Immune to Gravity, gives Demi, HP +10%, MP +10%. Chest: Fiend Haunt (Ch. 4). Drop: Stalwart (Oversoul); Shell Shocker; Lich. Bribe: Sand Worm; Stalwart (Oversoul); Stalwart (Fiend Arena); Shell Shocker; Shell Shocker (Fiend Arena). Prize: Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
             id = "accessory_freezerburn",
             title = "Freezerburn",
-            location = "Drop, Steal, Prize",
-            detail = "Fire and Ice added to attacks, Strength +10. Drop: Insect Matriarch (Fiend Arena; Oversoul). Steal: Zalamander (Oversoul). Prize: Tower Calibration (Thunder Plains); Level 4 chocobo to Bikanel or Mt. Gagazet.",
+            location = "Chest, Drop, Steal, Prize",
+            detail = "Fire and Ice added to attacks, Strength +10. Chest: Flan Rojo Fiend Tale. Drop: Insect Matriarch (Fiend Arena; Oversoul). Steal: Zalamander (Oversoul). Prize: Tower Calibration (Thunder Plains); Level 4 chocobo to Bikanel or Mt. Gagazet.",
             section = "Elements"
         ),
         ReferenceItem(
@@ -395,7 +395,7 @@ object Accessories {
             id = "accessory_tetra_gloves",
             title = "Tetra Gloves",
             location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Fire, Ice, Lightning and Water added to attacks, Strength +12, Magic +12. Shop: Open Air, Inc., 50,000 credits. Drop: Black Elemental. Steal: Bahamut (Fiend Arena). Bribe: Rhyos (Oversoul); Insect Matriarch (Fiend Arena). Prize: Tower Calibration (Thunder Plains).",
+            detail = "Fire, Ice, Lightning and Water added to attacks, Strength +12, Magic +12. Shop: Open Air, Inc., 50,000 credits. Drop: Black Elemental. Steal: Bahamut (Fiend Arena). Bribe: Rhyos (Oversoul); Insect Matriarch (Fiend Arena). Prize: Tower Calibration (Thunder Plains); Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
@@ -409,14 +409,14 @@ object Accessories {
             id = "accessory_tetra_guard",
             title = "Tetra Guard",
             location = "Drop, Steal, Bribe, Prize",
-            detail = "Immune to Fire, Ice, Lightning and Water, but not Gravity or Holy, Defense +15, Magic Defense +15. Drop: Black Elemental (Oversoul); Bahamut (Fiend Arena). Steal: Humbaba (Oversoul). Bribe: Shell Shocker (Oversoul). Prize: Tower Calibration (Thunder Plains).",
+            detail = "Immune to Fire, Ice, Lightning and Water, but not Gravity or Holy, Defense +15, Magic Defense +15. Drop: Black Elemental (Oversoul); Bahamut (Fiend Arena). Steal: Humbaba (Oversoul). Bribe: Shell Shocker (Oversoul). Prize: Tower Calibration (Thunder Plains); Grand Cup: Hard (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
             id = "accessory_tetra_bracelet",
             title = "Tetra Bracelet",
             location = "Chest, Shop, Bribe, Prize",
-            detail = "Fire, Ice, Lightning and Water damage heals, but not Gravity or Holy, Defense +20, Magic Defense +20. Chest: Guadosalam - Locked House (Ch. 5); get Episode Complete. Shop: Argent, Inc., 50,000 credits. Bribe: Zalamander (Oversoul); Critical Bug (Fiend Arena). Prize: Tower Calibration (Thunder Plains); Youth League Tournament (Fiend Arena).",
+            detail = "Fire, Ice, Lightning and Water damage heals, but not Gravity or Holy, Defense +20, Magic Defense +20. Chest: Guadosalam - Locked House (Ch. 5, needs Episode Complete). Shop: Argent, Inc., 50,000 credits. Bribe: Zalamander (Oversoul); Critical Bug (Fiend Arena). Prize: Tower Calibration (Thunder Plains); Youth League Tournament (Fiend Arena).",
             section = "Elements"
         ),
         ReferenceItem(
@@ -430,7 +430,7 @@ object Accessories {
             id = "accessory_mortal_shock",
             title = "Mortal Shock",
             location = "Chest, Shop, Drop, Steal, Prize",
-            detail = "Death added to attacks, gives Death, Strength -6, Magic +5. Chest: Flak Python Fiend Tale. Shop: Open Air, Inc., 12,000 credits (Publicity level 4). Drop: Ifrit (Fiend Arena). Steal: Barong (Oversoul); Barong (Fiend Arena); Queen Coeurl (Oversoul). Prize: Level 5 chocobo to Mt. Gagazet.",
+            detail = "Death added to attacks, gives Death, Strength -6, Magic +5. Chest: Flak Python Fiend Tale. Shop: Open Air, Inc., 12,000 credits (Publicity level 4 or higher). Drop: Ifrit (Fiend Arena). Steal: Barong (Oversoul); Barong (Fiend Arena); Queen Coeurl (Oversoul). Prize: Level 5 chocobo to Mt. Gagazet.",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -453,8 +453,8 @@ object Accessories {
         ReferenceItem(
             id = "accessory_mute_shock",
             title = "Mute Shock",
-            location = "Shop, Steal, Prize",
-            detail = "Silence added to attacks, gives Silence, Strength -5, Magic +3. Shop: Guadosalam (Ch. 1, 2, 5), 15,000 gil. Steal: Ochu (Oversoul); Flailing Ochu (Oversoul); Bahamut. Prize: Level 5 chocobo to Mi'ihen Highroad.",
+            location = "Chest, Shop, Steal, Prize",
+            detail = "Silence added to attacks, gives Silence, Strength -5, Magic +3. Chest: Cactuar Hollow (Ch. 5). Shop: Guadosalam (Ch. 1, 2, 5), 15,000 gil. Steal: Ochu (Oversoul); Flailing Ochu (Oversoul); Bahamut. Prize: Level 5 chocobo to Mi'ihen Highroad.",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -516,15 +516,15 @@ object Accessories {
         ReferenceItem(
             id = "accessory_twist_headband",
             title = "Twist Headband",
-            location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Sleep, Defense +4, Magic Defense +4. Shop: Celsius (any time), 3,000 gil; Kilika Port (Ch. 1, 3, 5), 3,000 gil. Drop: Haunt; Malboro (Oversoul); Ochu; Ormi. Steal: Ochu. Bribe: Assassin Bee (Oversoul). Prize: Level 5 chocobo to Djose.",
+            location = "Chest, Shop, Drop, Steal, Bribe, Prize",
+            detail = "Immune to Sleep, Defense +4, Magic Defense +4. Chest: Cactuar Hollow (Ch. 5). Shop: Celsius (any time), 3,000 gil; Kilika Port (Ch. 1, 3, 5), 3,000 gil. Drop: Haunt; Malboro (Oversoul); Ochu; Ormi. Steal: Ochu. Bribe: Assassin Bee (Oversoul). Prize: Level 5 chocobo to Djose.",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_white_cape",
             title = "White Cape",
-            location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Silence, Defense +4, Magic Defense +4. Shop: Celsius (any time), 3,000 gil; Kilika Port (Ch. 1, 3, 5), 3,000 gil. Drop: Tomb; Flailing Ochu (Oversoul). Steal: Assassin Bee (Oversoul); Flailing Ochu; Cindy; Logos. Bribe: Cephalotus. Prize: Level 5 chocobo to Mi'ihen Highroad.",
+            location = "Chest, Shop, Drop, Steal, Bribe, Prize",
+            detail = "Immune to Silence, Defense +4, Magic Defense +4. Chest: Floating Ruins (Ch. 2). Shop: Celsius (any time), 3,000 gil; Kilika Port (Ch. 1, 3, 5), 3,000 gil. Drop: Tomb; Flailing Ochu (Oversoul). Steal: Assassin Bee (Oversoul); Flailing Ochu; Cindy; Logos. Bribe: Cephalotus. Prize: Level 5 chocobo to Mi'ihen Highroad.",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -537,8 +537,8 @@ object Accessories {
         ReferenceItem(
             id = "accessory_star_pendant",
             title = "Star Pendant",
-            location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Poison, Defense +4, Magic Defense +4. Shop: Celsius (any time), 4,000 gil; Kilika Port (Ch. 1, 3, 5), 4,000 gil. Drop: Assassin Bee; Boris; Taromaiti. Steal: Aculeate (Oversoul); Vespa (Oversoul); King Takouba. Bribe: Archaeothyris; Aculeate; Haunt; Mycotoxin; Boris (Oversoul). Prize: Level 5 chocobo to Kilika.",
+            location = "Chest, Shop, Drop, Steal, Bribe, Prize",
+            detail = "Immune to Poison, Defense +4, Magic Defense +4. Chest: Floating Ruins (Ch. 1). Shop: Celsius (any time), 4,000 gil; Kilika Port (Ch. 1, 3, 5), 4,000 gil. Drop: Assassin Bee; Boris; Taromaiti. Steal: Aculeate (Oversoul); Vespa (Oversoul); King Takouba. Bribe: Archaeothyris; Aculeate; Haunt; Mycotoxin; Boris (Oversoul). Prize: Level 5 chocobo to Kilika.",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -566,70 +566,70 @@ object Accessories {
             id = "accessory_favorite_outfit",
             title = "Favorite Outfit",
             location = "Chest, Shop, Drop",
-            detail = "Immune to Itchy, Evasion +10, Luck +10. Chest: Mushroom Rock Road (Ch. 1). Shop: Guadosalam (Ch. 3, 5), 4,000 gil. Drop: Logos (fought at Chateau Leblanc).",
+            detail = "Immune to Itchy, Evasion +10, Luck +10. Chest: Mushroom Rock Road (Ch. 1); Besaid Temple (Ch. 3). Shop: Guadosalam (Ch. 3, 5), 4,000 gil. Drop: Logos (fought at Chateau Leblanc).",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_pearl_necklace",
             title = "Pearl Necklace",
             location = "Chest, Shop, Drop",
-            detail = "Immune to Pointless, Defense +4, Magic Defense +4. Chest: Thunder Plains - South (Ch. 2); Bevelle Underground (Ch. 2). Shop: Guadosalam (Ch. 1, 2, 5), 4,000 gil; Bikanel Oasis (Ch. 3, 5), 4,000 gil; Argent, Inc., 1,000 credits (Publicity level 4). Drop: Baralai (Bevelle Underground; Ch. 2).",
+            detail = "Immune to Pointless, Defense +4, Magic Defense +4. Chest: Thunder Plains - South (Ch. 2); Bevelle Underground (Ch. 2). Shop: Guadosalam (Ch. 1, 2, 5), 4,000 gil; Bikanel Oasis (Ch. 3, 5), 4,000 gil; Argent, Inc., 1,000 credits (Publicity level 4 or higher). Drop: Baralai (Bevelle Underground; Ch. 2).",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_pretty_orb",
             title = "Pretty Orb",
             location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Slow, Defense +4, Magic Defense +4. Shop: Bikanel Oasis (Ch. 3, 5), 4,000 gil; Open Air, Inc., 1,000 credits (Publicity level 4). Drop: Anole; Haizhe (Oversoul); Aka Manah. Steal: Haizhe; Haizhe (Fiend Arena). Bribe: Boris; Haizhe; Haizhe (Fiend Arena). Prize: Level 5 chocobo to Zanarkand.",
+            detail = "Immune to Slow, Defense +4, Magic Defense +4. Shop: Bikanel Oasis (Ch. 3, 5), 4,000 gil; Open Air, Inc., 1,000 credits (Publicity level 4 or higher). Drop: Anole; Haizhe (Oversoul); Aka Manah. Steal: Haizhe; Haizhe (Fiend Arena). Bribe: Boris; Haizhe; Haizhe (Fiend Arena). Prize: Level 5 chocobo to Zanarkand.",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_dragonfly_orb",
             title = "Dragonfly Orb",
-            location = "Shop, Drop, Steal, Bribe",
-            detail = "Immune to Stop, Defense +4, Magic Defense +4. Shop: Bikanel Oasis (Ch. 3, 5), 4,000 gil. Drop: Deep Haizhe (Oversoul); Aeshma. Steal: Deep Haizhe; Deep Haizhe (Fiend Arena). Bribe: Deep Haizhe (4,120 Gil x1); Deep Haizhe (Fiend Arena).",
+            location = "Shop, Drop, Steal, Bribe, Prize",
+            detail = "Immune to Stop, Defense +4, Magic Defense +4. Shop: Bikanel Oasis (Ch. 3, 5), 4,000 gil. Drop: Deep Haizhe (Oversoul); Aeshma. Steal: Deep Haizhe; Deep Haizhe (Fiend Arena). Bribe: Deep Haizhe (4,120 Gil x1); Deep Haizhe (Fiend Arena). Prize: Level 5 chocobo to Calm Lands.",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_beaded_brooch",
             title = "Beaded Brooch",
             location = "Chest, Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Silence and Darkness, Defense +8, Magic Defense +8. Chest: White Elemental Fiend Tale. Shop: Lake Macalania (Wantz's shop, Ch. 5), 10,000 gil, after the episode; Kilika Port (Ch. 3, 5), 10,000 gil. Drop: Great Malboro (Oversoul); Ormi (Mt. Gagazet). Steal: Drowsy Ochu (Oversoul). Bribe: Malboro (Oversoul); Flailing Ochu. Prize: Gunner's Gauntlet.",
+            detail = "Immune to Silence and Darkness, Defense +8, Magic Defense +8. Chest: White Elemental Fiend Tale; Cactuar Hollow (Ch. 5). Shop: Lake Macalania (Wantz's shop, Ch. 5), 10,000 gil, after the episode; Kilika Port (Ch. 3, 5), 10,000 gil. Drop: Great Malboro (Oversoul); Ormi (Mt. Gagazet). Steal: Drowsy Ochu (Oversoul). Bribe: Malboro (Oversoul); Flailing Ochu. Prize: Gunner's Gauntlet.",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_glass_buckle",
             title = "Glass Buckle",
             location = "Chest, Shop, Steal, Bribe",
-            detail = "Immune to Poison and Sleep, Defense +8, Magic Defense +8. Chest: Mushroom Rock Road; Thunder Plains (Ch. 4). Shop: Kilika Port (Ch. 3, 5), 10,000 gil; Open Air, Inc., 2,500 credits (Publicity level 2). Steal: King Takouba (Oversoul). Bribe: King Takouba (Oversoul).",
+            detail = "Immune to Poison and Sleep, Defense +8, Magic Defense +8. Chest: Mushroom Rock Road; Thunder Plains (Ch. 4); Bully Cap or Purpurea Fiend Tale. Shop: Kilika Port (Ch. 3, 5), 10,000 gil; Open Air, Inc., 2,500 credits (Publicity level 2 or higher). Steal: King Takouba (Oversoul). Bribe: King Takouba (Oversoul).",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_faerie_earrings",
             title = "Faerie Earrings",
             location = "Chest, Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Confusion and Berserk, Defense +8, Magic Defense +8. Chest: Viper Sniper Fiend Tale. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Cindy; Mindy. Steal: Omega Weapon (Oversoul). Bribe: Vespa (Oversoul); Tomb; Ochu (Oversoul); Flailing Ochu (Oversoul); Epitaph. Prize: Gunner's Gauntlet.",
+            detail = "Immune to Confusion and Berserk, Defense +8, Magic Defense +8. Chest: Viper Sniper Fiend Tale; Cactuar Hollow (Ch. 5). Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Cindy; Mindy. Steal: Omega Weapon (Oversoul). Bribe: Vespa (Oversoul); Tomb; Ochu (Oversoul); Flailing Ochu (Oversoul); Epitaph. Prize: Gunner's Gauntlet.",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_kinesis_badge",
             title = "Kinesis Badge",
-            location = "Shop, Steal, Bribe",
-            detail = "Immune to Slow and Stop, Defense +8, Magic Defense +8. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode; Guadosalam (Ch. 1, 2), 10,000 gil. Steal: Boris (Oversoul); Aranea. Bribe: Haizhe (Oversoul); Deep Haizhe (Oversoul); Deep Haizhe (Fiend Arena).",
+            location = "Shop, Steal, Bribe, Prize",
+            detail = "Immune to Slow and Stop, Defense +8, Magic Defense +8. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode; Guadosalam (Ch. 1, 2), 10,000 gil. Steal: Boris (Oversoul); Aranea. Bribe: Haizhe (Oversoul); Deep Haizhe (Oversoul); Deep Haizhe (Fiend Arena). Prize: Level 4 chocobo to Zanarkand.",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_safety_bit",
             title = "Safety Bit",
             location = "Chest, Shop, Drop, Bribe, Prize",
-            detail = "Immune to Petrification and Death, Defense +12, Magic Defense +12. Chest: Haunt Fiend Tale. Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Ultima Weapon; Omega Weapon. Bribe: Takouba (Oversoul); Daeva; Monolith. Prize: Rehearshal's Shtarting? mini-game (score 50-99 points; Ch. 4).",
+            detail = "Immune to Petrification and Death, Defense +12, Magic Defense +12. Chest: Haunt Fiend Tale; Thunder Plains - South (Ch. 3). Shop: Lake Macalania (O'aka and Wantz's shop, Ch. 5), 10,000 gil, after the episode. Drop: Ultima Weapon; Omega Weapon. Bribe: Takouba (Oversoul); Daeva; Monolith. Prize: Rehearshal's Shtarting? mini-game (score 50-99 points; Ch. 4).",
             section = "Status effects"
         ),
         ReferenceItem(
             id = "accessory_wall_ring",
             title = "Wall Ring",
-            location = "Shop, Drop, Steal, Bribe",
-            detail = "Protect and Shell at low HP. Shop: Guadosalam (Ch. 3), 10,000 gil. Drop: Barbuta (Oversoul); Gemini; Chocobo Eater; Chocobo Eater (Fiend Arena); Elma; Lucil (Fiend Arena); Valefor (Fiend Arena). Steal: Bicocette (Oversoul); Gemini; Garik Ronso (Fiend Arena); Chocobo Eater (Fiend Arena); Valefor (Fiend Arena). Bribe: Bascinet; Gemini; Chocobo Eater (Fiend Arena).",
+            location = "Chest, Shop, Drop, Steal, Bribe",
+            detail = "Protect and Shell at low HP. Chest: Besaid Waterfall Way (Ch. 2); Cavern of the Stolen Fayth (Ch. 3). Shop: Guadosalam (Ch. 3), 10,000 gil. Drop: Barbuta (Oversoul); Gemini; Chocobo Eater; Chocobo Eater (Fiend Arena); Elma; Lucil (Fiend Arena); Valefor (Fiend Arena). Steal: Bicocette (Oversoul); Gemini; Garik Ronso (Fiend Arena); Chocobo Eater (Fiend Arena); Valefor (Fiend Arena). Bribe: Bascinet; Gemini; Chocobo Eater (Fiend Arena).",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -671,7 +671,7 @@ object Accessories {
             id = "accessory_defense_bracer",
             title = "Defense Bracer",
             location = "Chest, Steal, Bribe, Prize",
-            detail = "Always under Protect and Shell. Chest: Calm Lands (Ch. 5). Steal: Valefor (Fiend Arena). Bribe: Adamantoise (Oversoul); Ultima Weapon (137,200 Gil x8); Adamantortoise (Oversoul); Heavy Sallet (Oversoul); Chocobo Eater (Fiend Arena). Prize: Youth League Tournament (Fiend Arena).",
+            detail = "Always under Protect and Shell. Chest: Calm Lands (Ch. 5); Mega Tonberry Fiend Tale. Steal: Valefor (Fiend Arena). Bribe: Adamantoise (Oversoul); Ultima Weapon (137,200 Gil x8); Adamantortoise (Oversoul); Heavy Sallet (Oversoul); Chocobo Eater (Fiend Arena). Prize: Youth League Tournament (Fiend Arena).",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -691,8 +691,8 @@ object Accessories {
         ReferenceItem(
             id = "accessory_sword_lore",
             title = "Sword Lore",
-            location = "Shop, Drop, Steal, Bribe",
-            detail = "Use Warrior abilities she has learned on any dressphere, Strength +12. Shop: Lake Macalania (O'aka's shop, Ch. 5), 50,000 gil, after the episode. Drop: Tidus (Fiend Arena). Steal: Paine (Den of Woe). Bribe: Tonberry (Oversoul); Mega Tonberry.",
+            location = "Shop, Drop, Steal, Bribe, Gift",
+            detail = "Use Warrior abilities she has learned on any dressphere, Strength +12. Shop: Lake Macalania (O'aka's shop, Ch. 5), 50,000 gil, after the episode. Drop: Tidus (Fiend Arena). Steal: Paine (Den of Woe). Bribe: Tonberry (Oversoul); Mega Tonberry. Gift: Calm Lands (Ch. 5): take the 50,000 gil chest behind the agency, then admit it to the Marriage Campaign man.",
             section = "Abilities"
         ),
         ReferenceItem(
@@ -789,8 +789,8 @@ object Accessories {
         ReferenceItem(
             id = "accessory_cats_bell",
             title = "Cat's Bell",
-            location = "Chest",
-            detail = "Regains HP while walking, HP +15%. Chest: Kilika Temple (Ch. 5); Ruin Depths Gift:; Talk to Pacce in Bevelle (Ch. 2, must side with New Yevon).",
+            location = "Chest, Gift",
+            detail = "Regains HP while walking, HP +15%. Chest: Kilika Temple (Ch. 5); Ruin Depths. Gift: Talk to Pacce in Bevelle (Ch. 2, must side with New Yevon).",
             section = "Special"
         ),
         ReferenceItem(
@@ -817,15 +817,15 @@ object Accessories {
         ReferenceItem(
             id = "accessory_gold_hairpin",
             title = "Gold Hairpin",
-            location = "Chest, Bribe, Prize",
-            detail = "Half MP cost in battle, Magic +20. Chest: Chateau Leblanc (complete Duty Calls mini-game on the first attempt). Bribe: Blue Elemental (Oversoul); Great Haunt. Prize: Blitzball; Fiend World Cup (Fiend Arena) Gift:; Talk to the friendly Tonberry in the Via Infinito.",
+            location = "Chest, Bribe, Prize, Gift",
+            detail = "Half MP cost in battle, Magic +20. Chest: Chateau Leblanc (complete Duty Calls mini-game on the first attempt). Bribe: Blue Elemental (Oversoul); Great Haunt. Prize: Blitzball; Fiend World Cup (Fiend Arena). Gift: Talk to the friendly Tonberry in the Via Infinito.",
             section = "Special"
         ),
         ReferenceItem(
             id = "accessory_soul_of_thamasa",
             title = "Soul of Thamasa",
             location = "Chest, Shop, Drop, Bribe, Prize",
-            detail = "Spells 150% as strong, double MP cost, Magic +15. Chest: Zanarkand Dome (Ch. 2, 3); Complete the Operation: Monkey! side quest. Shop: Argent, Inc., 12,000 credits (Publicity level 4). Drop: Ixion; Ixion (Fiend Arena). Bribe: Detonator (Oversoul); Volcano; Seymour (Fiend Arena). Prize: Fiend World Cup (Fiend Arena).",
+            detail = "Spells 150% as strong, double MP cost, Magic +15. Chest: Zanarkand Dome (Ch. 2, 3); Complete the Operation: Monkey! side quest. Shop: Argent, Inc., 12,000 credits (Publicity level 4 or higher). Drop: Ixion; Ixion (Fiend Arena). Bribe: Detonator (Oversoul); Volcano; Seymour (Fiend Arena). Prize: Fiend World Cup (Fiend Arena).",
             section = "Special"
         ),
         ReferenceItem(
@@ -891,7 +891,7 @@ object Accessories {
             id = "accessory_cat_nip",
             title = "Cat Nip",
             location = "Chest",
-            detail = "At critical HP every hit does 9,999 and healing items restore 9,999, always under Berserk and Slow (International and HD versions only). Chest: Celsius (Ch. 2), for pushing Tobli and the band into the lift after skipping the Ch. 1 Moonflow mission. Japanese version only.",
+            detail = "At critical HP every hit does 9,999 and healing items restore 9,999, always under Berserk and Slow (International and HD versions only). Chest: Celsius (Ch. 2), for pushing Tobli and the band into the lift after skipping the Ch. 1 Moonflow mission (Japanese version only); Via Infinito - Cloister 40 (defeat Black Elemental).",
             section = "Special"
         ),
         ReferenceItem(
@@ -912,7 +912,7 @@ object Accessories {
             id = "accessory_enterprise",
             title = "Enterprise",
             location = "Chest, Drop, Prize",
-            detail = "Max HP can pass 9,999. Chest: Celsius (Ch. 2), for pushing Tobli and the band into the lift after skipping the Ch. 1 Moonflow mission. Drop: Major Numerus (Unum and Tria heads; Fiend Arena). Prize: Beat the Cursed Core Sphere player at Sphere Break in Luca.",
+            detail = "Max HP can pass 9,999. Chest: Celsius (Ch. 2), for pushing Tobli and the band into the lift after skipping the Ch. 1 Moonflow mission. Drop: Major Numerus (Unum and Tria heads; Fiend Arena). Prize: Beat the Cursed Core Sphere player at Sphere Break in Luca, once you release Varan.",
             section = "Special"
         ),
         ReferenceItem(

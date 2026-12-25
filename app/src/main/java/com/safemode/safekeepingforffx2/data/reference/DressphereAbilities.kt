@@ -307,7 +307,7 @@ object DressphereAbilities {
             id = "ability_warrior_assault",
             title = "Assault",
             location = "100 AP, after Sentinel",
-            detail = "Berserk, Haste, Shell, + Protect, whole party.",
+            detail = "Berserk, Haste, Shell and Protect, whole party.",
             section = "Warrior"
         ),
         ReferenceItem(
@@ -1272,21 +1272,21 @@ object DressphereAbilities {
             id = "ability_alchemist_chemist",
             title = "Chemist",
             location = "40 AP",
-            detail = "The potency of recovery items x2.",
+            detail = "Recovery items work twice as well.",
             section = "Alchemist"
         ),
         ReferenceItem(
             id = "ability_alchemist_elementalist",
             title = "Elementalist",
             location = "80 AP",
-            detail = "The potency of elemental items x2.",
+            detail = "Elemental items work twice as well.",
             section = "Alchemist"
         ),
         ReferenceItem(
             id = "ability_alchemist_physicist",
             title = "Physicist",
             location = "100 AP, after Chemist and Elementalist",
-            detail = "The potency of non-elemental items x2.",
+            detail = "Non-elemental items work twice as well.",
             section = "Alchemist"
         ),
         ReferenceItem(

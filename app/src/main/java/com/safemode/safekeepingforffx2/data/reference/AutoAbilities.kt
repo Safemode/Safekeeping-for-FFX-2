@@ -125,7 +125,7 @@ object AutoAbilities {
             id = "auto_ability_chemist",
             title = "Chemist",
             location = "Dressphere: Alchemist",
-            detail = "The potency of recovery items x2."
+            detail = "Recovery items work twice as well."
         ),
         ReferenceItem(
             id = "auto_ability_confuseproof",
@@ -263,7 +263,7 @@ object AutoAbilities {
             id = "auto_ability_elementalist",
             title = "Elementalist",
             location = "Dressphere: Alchemist",
-            detail = "The potency of elemental items x2."
+            detail = "Elemental items work twice as well."
         ),
         ReferenceItem(
             id = "auto_ability_evade_and_counter",
@@ -632,7 +632,7 @@ object AutoAbilities {
             id = "auto_ability_physicist",
             title = "Physicist",
             location = "Dressphere: Alchemist",
-            detail = "The potency of non-elemental items x2."
+            detail = "Non-elemental items work twice as well."
         ),
         ReferenceItem(
             id = "auto_ability_piercing_magic",

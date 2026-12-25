@@ -88,21 +88,21 @@ object FiendTales {
         ReferenceItem(
             id = "tale_aka_manah",
             title = "Aka Manah",
-            location = "Kilika Island, Luca",
+            location = "From Daeva",
             detail = "3 story levels. When released: turns into Aeshma.",
             section = "Road to Almighty Shinra"
         ),
         ReferenceItem(
             id = "tale_aeshma",
             title = "Aeshma",
-            location = "Kilika Island, Luca",
+            location = "From Aka Manah",
             detail = "3 story levels. When released: turns into Jahi.",
             section = "Road to Almighty Shinra"
         ),
         ReferenceItem(
             id = "tale_jahi",
             title = "Jahi",
-            location = "Kilika Island, Luca",
+            location = "From Aeshma",
             detail = "3 story levels. When released: starts the \"Capture the Fiend Traitor!\" mission, and you can now trap Tomb.",
             section = "Road to Almighty Shinra"
         ),
@@ -130,7 +130,7 @@ object FiendTales {
         ReferenceItem(
             id = "tale_ultima_weapon",
             title = "Ultima Weapon",
-            location = "Creature Creator",
+            location = "From Monolith",
             detail = "4 story levels. When released: starts the \"Fiend Deathmatch!\" mission and unlocks the Fiend Portal cup.",
             section = "Road to Almighty Shinra"
         ),
