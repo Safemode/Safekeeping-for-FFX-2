@@ -6,6 +6,7 @@ import androidx.compose.material.icons.filled.Adjust
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Build
+import androidx.compose.material.icons.filled.Campaign
 import androidx.compose.material.icons.filled.Checkroom
 import androidx.compose.material.icons.filled.CollectionsBookmark
 import androidx.compose.material.icons.filled.Diamond
@@ -34,6 +35,7 @@ import com.safemode.safekeepingforffx2.data.reference.ArenaCups
 import com.safemode.safekeepingforffx2.data.reference.AutoAbilities
 import com.safemode.safekeepingforffx2.data.reference.Bestiary
 import com.safemode.safekeepingforffx2.data.reference.BlueBullets
+import com.safemode.safekeepingforffx2.data.reference.CampaignReplies
 import com.safemode.safekeepingforffx2.data.reference.ChecklistCategory
 import com.safemode.safekeepingforffx2.data.reference.Creatures
 import com.safemode.safekeepingforffx2.data.reference.CrimsonSpheres
@@ -97,7 +99,14 @@ sealed interface DrawerEntry {
         val destinations: List<Ffx2Destination>,
         /** False for a group of tools and lookups, which has nothing to count. */
         val showProgress: Boolean = true
-    ) : DrawerEntry
+    ) : DrawerEntry {
+        /** The lists that make up the group's count. */
+        val countedCategories: List<ChecklistCategory>
+            get() = if (!showProgress) emptyList() else destinations
+                .filterIsInstance<Ffx2Destination.Checklist>()
+                .map { it.category }
+                .filter { it.trackProgress && it.countInDrawer }
+    }
 }
 
 /**
@@ -117,6 +126,7 @@ val drawerLayout: List<DrawerEntry> = listOf(
             Ffx2Destination.Checklist(StoryCompletion.category, Icons.Filled.AutoStories),
             Ffx2Destination.Checklist(EpisodeCompletes.category, Icons.Filled.Flag),
             Ffx2Destination.Checklist(SideQuests.category, Icons.Filled.Explore),
+            Ffx2Destination.Checklist(CampaignReplies.category, Icons.Filled.Campaign),
             Ffx2Destination.Checklist(Trophies.category, Icons.Filled.EmojiEvents)
         )
     ),

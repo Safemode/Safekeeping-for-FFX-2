@@ -24,6 +24,12 @@ data class ChecklistCategory(
      */
     val showOnHome: Boolean = true,
     /**
+     * False for a list nobody needs to finish, like the campaign replies, where a fraction of the
+     * entries is enough. Its drawer group leaves it out of the count, which could never fill up
+     * otherwise.
+     */
+    val countInDrawer: Boolean = true,
+    /**
      * An item that stands for "everything else in this list", like the platinum trophy. It ticks
      * itself when the last of the others is ticked, and unticks when one of them is unticked.
      */

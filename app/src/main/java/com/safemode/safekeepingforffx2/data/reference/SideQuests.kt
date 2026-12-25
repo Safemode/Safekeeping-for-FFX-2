@@ -13,6 +13,9 @@ object SideQuests {
         id = CATEGORY_ID,
         label = "Side Quests",
         collapsible = true,
+        sectionNotes = mapOf(
+            "Operation: Monkey!" to "Match the pairs in order. Pick up the monkey with hearts over its head and carry it to its partner. The wrong partner can steal gil."
+        ),
         items = part1() + part2()
     )
 
@@ -23,7 +26,7 @@ object SideQuests {
             id = "side_publicity",
             title = "Publicity Campaign: over 400 points",
             location = "Calm Lands, then all of Spira",
-            detail = "Sign up with Open Air or Argent by the hover, then promote them to people everywhere through Chapter 4. The best of the five replies is worth five points.",
+            detail = "Sign up with Open Air or Argent by the hover, then promote them to people everywhere through Chapter 4. The Campaign Replies list has the best answer for each person, worth five points.",
             caution = Caution.Missable,
             section = "Campaigns",
             storyStage = StoryStage.CH1_BEVELLE
@@ -32,7 +35,7 @@ object SideQuests {
             id = "side_marriage",
             title = "Marriage Campaign: 70 points",
             location = "Calm Lands, then all of Spira",
-            detail = "Agree to help the man near the shop. Only women count. Pays a Speed Bracer in Chapter 5.",
+            detail = "Agree to help the man near the shop. Only women count, and the Campaign Replies list has their best answers. Pays a Speed Bracer in Chapter 5.",
             caution = Caution.Missable,
             section = "Campaigns",
             storyStage = StoryStage.CH1_BEVELLE
@@ -96,7 +99,127 @@ object SideQuests {
             location = "Zanarkand Ruins",
             detail = "Match all 12 pairs of monkeys in Chapter 2 or 3. Pays a Soul of Thamasa.",
             caution = Caution.Missable,
-            section = "Monkeys",
+            section = "Operation: Monkey!",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_birch_sequoia",
+            title = "Birch and Sequoia",
+            location = "Birch: The Beyond. Sequoia: Chamber of the Fayth",
+            detail = "",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 1",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_spring_autumn",
+            title = "Spring and Autumn",
+            location = "Spring: Great Hall. Autumn: Cloister",
+            detail = "Autumn is in the small area before the lift room.",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 2",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_dusky_dawne",
+            title = "Dusky and Dawne",
+            location = "Dusky: Corridor. Dawne: The Beyond",
+            detail = "",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 3",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_rosemary_thyme",
+            title = "Rosemary and Thyme",
+            location = "Rosemary: Great Hall. Thyme: Cloister",
+            detail = "",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 4",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_terran_skye",
+            title = "Terran and Skye",
+            location = "Terran: Cloister. Skye: The Beyond",
+            detail = "",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 5",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_minni_maxx",
+            title = "Minni and Maxx",
+            location = "Minni: Great Hall. Maxx: Cloister",
+            detail = "Maxx is behind the computer display.",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 6",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_summer_winter",
+            title = "Summer and Winter",
+            location = "Summer: Chamber of the Fayth. Winter: Corridor",
+            detail = "Winter is by the chest.",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 7",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_peke_valli",
+            title = "Peke and Valli",
+            location = "Peke: Cloister. Valli: Chamber of the Fayth",
+            detail = "",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 8",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_canis_felina",
+            title = "Canis and Felina",
+            location = "Canis: Great Hall. Felina: Corridor",
+            detail = "Felina is close to where Winter was.",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 9",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_arroh_quivrr",
+            title = "Arroh and Quivrr",
+            location = "Arroh: Cloister. Quivrr: Corridor",
+            detail = "Quivrr is on the top landing before the cloister.",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 10",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_golde_sylva",
+            title = "Golde and Sylva",
+            location = "Golde: Chamber of the Fayth. Sylva: Corridor",
+            detail = "Sylva is on the round landing before the cloister.",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 11",
+            storyStage = StoryStage.CH2_ZANARKAND
+        ),
+        ReferenceItem(
+            id = "side_monkey_luna_sol",
+            title = "Luna and Sol",
+            location = "Luna: Corridor. Sol: Great Hall",
+            detail = "",
+            caution = Caution.Missable,
+            section = "Operation: Monkey!",
+            tag = "Pair 12",
             storyStage = StoryStage.CH2_ZANARKAND
         ),
         ReferenceItem(
@@ -104,7 +227,7 @@ object SideQuests {
             title = "Squatter monkeys: 13 of 13",
             location = "Kilika Woods",
             detail = "Catch all 13, then talk to the woman in blue at the port for the Chaos Maelstrom grid.",
-            section = "Monkeys",
+            section = "Squatter monkeys",
             storyStage = StoryStage.CH3_KILIKA
         ),
         ReferenceItem(
@@ -422,7 +545,10 @@ object SideQuests {
             detail = "Use the Besaid Key and the Search Sphere to find four more digits. Raging Giant is behind the door.",
             section = "Optional dungeons",
             storyStage = StoryStage.CH3_CALM
-        ),
+        )
+    )
+
+    private fun part2(): List<ReferenceItem> = listOf(
         ReferenceItem(
             id = "side_via_20",
             title = "Cloister 20: Aranea",
@@ -518,10 +644,7 @@ object SideQuests {
             detail = "Whistle four times at the end of Chapter 3. After the final boss, press the button while Yuna walks through the flowers and tell the fayth yes.",
             section = "Endings",
             storyStage = StoryStage.HEART
-        )
-    )
-
-    private fun part2(): List<ReferenceItem> = listOf(
+        ),
         ReferenceItem(
             id = "side_ending_perfect",
             title = "Ending: Perfect",

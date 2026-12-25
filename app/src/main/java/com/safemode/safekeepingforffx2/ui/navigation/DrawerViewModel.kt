@@ -33,12 +33,7 @@ class DrawerViewModel(
     /** Every counted list, with the drawer group it rolls up into. */
     private val sources: List<Pair<String, ChecklistCategory>> = drawerLayout
         .filterIsInstance<DrawerEntry.Group>()
-        .filter { it.showProgress }
-        .flatMap { group ->
-            group.destinations.filterIsInstance<Ffx2Destination.Checklist>()
-                .filter { it.category.trackProgress }
-                .map { group.id to it.category }
-        }
+        .flatMap { group -> group.countedCategories.map { group.id to it } }
 
     /** Group id to its summed count. Empty until the first counts arrive, which hides the numbers. */
     @OptIn(ExperimentalCoroutinesApi::class)

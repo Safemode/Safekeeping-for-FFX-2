@@ -13,6 +13,7 @@ No ads, no account and no internet access.
 - Story Completion - every scene that adds to the percentage, in an order that never locks anything out, with what your save file should read after each stop. Switch between the Youth League and New Yevon sides.
 - Episode Completes - all 15 locations in Chapter 5, and what each one needs.
 - Side Quests - campaigns, minigames, optional dungeons, the ten Cactuar gatekeepers, the Via Infinito and the endings.
+- Campaign Replies - the best answer for every person in the Publicity and Marriage campaigns, by chapter and town.
 - Trophies - including the ones from Last Mission.
 
 **Dresspheres & Grids**

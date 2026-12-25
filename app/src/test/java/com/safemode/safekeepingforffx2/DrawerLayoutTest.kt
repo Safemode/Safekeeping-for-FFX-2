@@ -30,7 +30,7 @@ class DrawerLayoutTest {
     fun `100 percent completion comes first, led by the story`() {
         assertEquals("completion", groups.first().id)
         assertEquals(
-            listOf("Story Completion", "Episode Completes", "Side Quests", "Trophies"),
+            listOf("Story Completion", "Episode Completes", "Side Quests", "Campaign Replies", "Trophies"),
             labelsIn("completion")
         )
     }
@@ -41,6 +41,14 @@ class DrawerLayoutTest {
         AllLists.categories.forEach { category ->
             assertEquals(category.id, category.label !in labelsIn("reference"), category.trackProgress)
         }
+    }
+
+    @Test
+    fun `the campaign replies stay out of the 100 percent count, since nobody needs them all`() {
+        assertEquals(
+            labelsIn("completion") - "Campaign Replies",
+            groups.single { it.id == "completion" }.countedCategories.map { it.label }
+        )
     }
 
     @Test

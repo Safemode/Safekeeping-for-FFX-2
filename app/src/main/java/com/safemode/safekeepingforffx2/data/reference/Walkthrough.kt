@@ -635,7 +635,7 @@ object Walkthrough {
             id = "walk_ch1_bevelle_publicity",
             title = "Sign up for Publicity",
             location = "Calm Lands",
-            detail = "Two people stand by the hover near the entrance, one for Open Air and one for Argent. Pick either: only a few prizes differ. From now on you can press a button to pitch the company to people around Spira.",
+            detail = "Two people stand by the hover near the entrance, one for Open Air and one for Argent. Pick either: only a few prizes differ. From now on you can press a button to pitch the company to people around Spira. The Campaign Replies list has the best answer for each of them.",
             section = StoryStage.CH1_BEVELLE.label,
             storyStage = StoryStage.CH1_BEVELLE
         ),
@@ -1342,7 +1342,7 @@ object Walkthrough {
             id = "walk_ch2_zanarkand_monkeys",
             title = "Pair up the monkeys",
             location = "Zanarkand Ruins",
-            detail = "Match all twelve pairs around the ruins. You can do this in Chapter 2 or 3, and a Chapter 5 scene needs it. You get a Soul of Thamasa.",
+            detail = "Pick up the monkey with hearts over its head and carry it to its partner, in this order. The wrong partner can steal gil. You can do this in Chapter 2 or 3, and a Chapter 5 scene needs it. You get a Soul of Thamasa.\n1. Birch: the Beyond. Sequoia: the Chamber of the Fayth.\n2. Spring: the Great Hall. Autumn: the cloister.\n3. Dusky: the corridor. Dawne: the Beyond.\n4. Rosemary: the Great Hall. Thyme: the cloister.\n5. Terran: the cloister. Skye: the Beyond.\n6. Minni: the Great Hall. Maxx: the cloister.\n7. Summer: the Chamber of the Fayth. Winter: the corridor.\n8. Peke: the cloister. Valli: the Chamber of the Fayth.\n9. Canis: the Great Hall. Felina: the corridor.\n10. Arroh: the cloister. Quivrr: the corridor.\n11. Golde: the Chamber of the Fayth. Sylva: the corridor.\n12. Luna: the corridor. Sol: the Great Hall.",
             caution = Caution.Missable,
             tag = "Mission",
             section = StoryStage.CH2_ZANARKAND.label,
@@ -2050,7 +2050,7 @@ object Walkthrough {
             id = "walk_ch3_calm_points",
             title = "Check your campaign points",
             location = "Calm Lands",
-            detail = "You want more than 400 Publicity points before the end of the game. If you're short, make another round of the towns now.",
+            detail = "You want more than 400 Publicity points before you land here in Chapter 5, which takes 81 best answers. If you're short, make another round of the towns now with the Campaign Replies list.",
             section = StoryStage.CH3_CALM.label,
             storyStage = StoryStage.CH3_CALM
         ),
@@ -2424,7 +2424,7 @@ object Walkthrough {
             id = "walk_ch4_moonflow_publicity",
             title = "Catch up on Publicity",
             location = "Moonflow",
-            detail = "This is the only place you can campaign in this chapter. Talk to people on the way if you're under 400 points.",
+            detail = "This is the only place you can campaign in this chapter. If you're under 400 points, five people from the Campaign Replies list are along the way.",
             tag = "Optional",
             section = StoryStage.CH4_MOONFLOW.label,
             storyStage = StoryStage.CH4_MOONFLOW
