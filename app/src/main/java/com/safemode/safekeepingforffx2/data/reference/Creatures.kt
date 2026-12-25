@@ -34,22 +34,22 @@ object Creatures {
         ReferenceItem(
             id = "creature_agama",
             title = "Agama",
-            location = "Luca, Djose Temple, Moonflow",
-            detail = "Trap Pod S, or SP set to Reptile. Luca: any chapter. Djose Temple: any chapter (S stops in Ch. 5 once you enter the Farplane). Moonflow: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Reptile.\nLuca: any chapter\nDjose Temple: any chapter (S stops in Ch. 5 once you enter the Farplane)\nMoonflow: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_ahriman",
             title = "Ahriman",
-            location = "Luca, Calm Lands, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Evil Eye. Luca: any chapter. Calm Lands: Ch. 1. Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Evil Eye.\nLuca: any chapter\nCalm Lands: Ch. 1\nMt. Gagazet: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_anole",
             title = "Anole",
-            location = "Luca, Thunder Plains, Zanarkand Ruins",
-            detail = "Trap Pod S, or SP set to Reptile. Luca, Zanarkand Ruins: any chapter. Thunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Reptile.\nLuca: any chapter\nThunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens)\nZanarkand Ruins: any chapter",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -62,36 +62,36 @@ object Creatures {
         ReferenceItem(
             id = "creature_arast",
             title = "Arast",
-            location = "Besaid Island, Djose Temple",
-            detail = "Trap Pod S, or SP set to Imp/Revenant. Besaid Island: Ch. 5. Djose Temple: Ch. 5 (after you enter the Farplane).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Imp/Revenant.\nBesaid Island: Ch. 5\nDjose Temple: Ch. 5 (after you enter the Farplane)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_archaeothyris",
             title = "Archaeothyris",
-            location = "Mushroom Rock Road, Djose Temple, Moonflow",
-            detail = "Trap Pod S, or SP set to Reptile. Mushroom Rock Road, Moonflow: Ch. 3 to 5. Djose Temple: Ch. 3 to 5 (S stops in Ch. 5 once you enter the Farplane).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Reptile.\nMushroom Rock Road: Ch. 3 to 5\nDjose Temple: Ch. 3 to 5 (S stops in Ch. 5 once you enter the Farplane)\nMoonflow: Ch. 3 to 5",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_armet",
             title = "Armet",
-            location = "Luca, Thunder Plains",
-            detail = "Trap Pod S, or SP set to Helm. Luca: Ch. 2 to 5. Thunder Plains: Ch. 2 to 5 (S stops in Ch. 5 once the New Cave opens).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Helm.\nLuca: Ch. 2 to 5\nThunder Plains: Ch. 2 to 5 (S stops in Ch. 5 once the New Cave opens)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_assassin_bee",
             title = "Assassin Bee",
-            location = "Kilika Island, Djose Temple, Thunder Plains",
-            detail = "Trap Pod S, or SP set to Wasp. Kilika Island: Ch. 3 to 5. Djose Temple: Ch. 3 to 5 (S stops in Ch. 5 once you enter the Farplane). Thunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Wasp.\nKilika Island: Ch. 3 to 5\nDjose Temple: Ch. 3 to 5 (S stops in Ch. 5 once you enter the Farplane)\nThunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_barbuta",
             title = "Barbuta",
-            location = "Besaid Island, Luca, Mi'ihen Highroad, Moonflow, Thunder Plains, Macalania Woods",
-            detail = "Trap Pod S, or SP set to Helm. Besaid Island: Ch. 3, 4. Luca, Moonflow, Macalania Woods: Ch. 3 to 5. Mi'ihen Highroad: Ch. 3 to 5 (S stops in Ch. 5 once the Fiend Colony opens). Thunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Helm.\nBesaid Island: Ch. 3, 4\nLuca: Ch. 3 to 5\nMi'ihen Highroad: Ch. 3 to 5 (S stops in Ch. 5 once the Fiend Colony opens)\nMoonflow: Ch. 3 to 5\nThunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens)\nMacalania Woods: Ch. 3 to 5",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -111,15 +111,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_bicocette",
             title = "Bicocette",
-            location = "Luca, Thunder Plains, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Helm. Luca: any chapter. Thunder Plains, Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Helm.\nLuca: any chapter\nThunder Plains: Ch. 1, 2\nMt. Gagazet: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_blue_elemental",
             title = "Blue Elemental",
-            location = "Thunder Plains, Macalania Woods",
-            detail = "Trap Pod S, or SP set to Elemental. Thunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens). Macalania Woods: Ch. 3 to 5.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Elemental.\nThunder Plains: Ch. 3 to 5 (S stops in Ch. 5 once the New Cave opens)\nMacalania Woods: Ch. 3 to 5",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -146,15 +146,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_chocobo",
             title = "Chocobo",
-            location = "Luca, Mi'ihen Highroad, Calm Lands",
-            detail = "Trap Pod S. Luca: any chapter. Mi'ihen Highroad: any chapter (gone in Ch. 5 once the Fiend Colony opens). Calm Lands: any chapter (gone in Ch. 5 once the Ruin Depths open).",
+            location = "",
+            detail = "Trap Pod S.\nLuca: any chapter\nMi'ihen Highroad: any chapter (gone in Ch. 5 once the Fiend Colony opens)\nCalm Lands: any chapter (gone in Ch. 5 once the Ruin Depths open)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_coyote",
             title = "Coyote",
-            location = "Besaid Island, Luca, Mushroom Rock Road",
-            detail = "Trap Pod S, or SP set to Lupine. Besaid Island: Ch. 1 to 4 (SP only in Ch. 1, 2). Luca: any chapter. Mushroom Rock Road: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Lupine.\nBesaid Island: Ch. 1 to 4 (SP only in Ch. 1, 2)\nLuca: any chapter\nMushroom Rock Road: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -167,22 +167,22 @@ object Creatures {
         ReferenceItem(
             id = "creature_dark_elemental",
             title = "Dark Elemental",
-            location = "Besaid Island, Djose Temple",
-            detail = "Trap Pod S, or SP set to Elemental. Besaid Island: Ch. 5. Djose Temple: Ch. 5 (after you enter the Farplane).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Elemental.\nBesaid Island: Ch. 5\nDjose Temple: Ch. 5 (after you enter the Farplane)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_death_dauber",
             title = "Death Dauber",
-            location = "Kilika Island, Luca, Djose Temple, Calm Lands",
-            detail = "Trap Pod S, or SP set to Wasp. Kilika Island, Djose Temple: Ch. 1, 2. Luca: any chapter. Calm Lands: Ch. 2 to 4.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Wasp.\nKilika Island: Ch. 1, 2\nLuca: any chapter\nDjose Temple: Ch. 1, 2\nCalm Lands: Ch. 2 to 4",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_divebeak",
             title = "Divebeak",
-            location = "Luca, Mi'ihen Highroad, Calm Lands",
-            detail = "Trap Pod S, or SP set to Bird. Luca: any chapter. Mi'ihen Highroad, Calm Lands: Ch. 1.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Bird.\nLuca: any chapter\nMi'ihen Highroad: Ch. 1\nCalm Lands: Ch. 1",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -202,64 +202,64 @@ object Creatures {
         ReferenceItem(
             id = "creature_flak_python",
             title = "Flak Python",
-            location = "Luca, Guadosalam",
-            detail = "Trap Pod S, or SP set to Bandoleer. Luca: any chapter. Guadosalam: any chapter (SP only in Ch. 1).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Bandoleer.\nLuca: any chapter\nGuadosalam: any chapter (SP only in Ch. 1)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_flan_amarillo",
             title = "Flan Amarillo",
-            location = "Luca, Bevelle, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Flan. Luca: Ch. 2 to 5. Bevelle: Ch. 2 to 5 (S stops in Ch. 5 once you start the Via Infinito). Mt. Gagazet: Ch. 3 to 5.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Flan.\nLuca: Ch. 2 to 5\nBevelle: Ch. 2 to 5 (S stops in Ch. 5 once you start the Via Infinito)\nMt. Gagazet: Ch. 3 to 5",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_flan_azul",
             title = "Flan Azul",
-            location = "Besaid Island, Luca, Moonflow",
-            detail = "Trap Pod S, or SP set to Flan. Besaid Island: Ch. 1 to 4. Luca: any chapter. Moonflow: Ch. 1.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Flan.\nBesaid Island: Ch. 1 to 4\nLuca: any chapter\nMoonflow: Ch. 1",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_flan_blanco",
             title = "Flan Blanco",
-            location = "Luca, Moonflow, Macalania Woods, Bevelle, Calm Lands",
-            detail = "Trap Pod S, or SP set to Flan. Luca, Moonflow: Ch. 2 to 5. Macalania Woods: Ch. 3 to 5. Bevelle: Ch. 2 to 5 (S stops in Ch. 5 once you start the Via Infinito). Calm Lands: Ch. 2 to 5 (S stops in Ch. 5 once the Ruin Depths open; SP only in Ch. 3 to 5, until the Ruin Depths open). Holds an aeon fragment.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Flan.\nLuca: Ch. 2 to 5\nMoonflow: Ch. 2 to 5\nMacalania Woods: Ch. 3 to 5\nBevelle: Ch. 2 to 5 (S stops in Ch. 5 once you start the Via Infinito)\nCalm Lands: Ch. 2 to 5 (S stops in Ch. 5 once the Ruin Depths open; SP only in Ch. 3 to 5, until the Ruin Depths open)\nHolds an aeon fragment.",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_flan_palido",
             title = "Flan Palido",
-            location = "Luca, Mi'ihen Highroad, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Flan. Luca: any chapter. Mi'ihen Highroad, Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Flan.\nLuca: any chapter\nMi'ihen Highroad: Ch. 1, 2\nMt. Gagazet: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_fly_eye",
             title = "Fly Eye",
-            location = "Luca, Mi'ihen Highroad, Bikanel Desert",
-            detail = "Trap Pod S, or SP set to Evil Eye. Luca: any chapter. Mi'ihen Highroad: Ch. 1, 2. Bikanel Desert: Ch. 1.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Evil Eye.\nLuca: any chapter\nMi'ihen Highroad: Ch. 1, 2\nBikanel Desert: Ch. 1",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_gecko",
             title = "Gecko",
-            location = "Luca, Zanarkand Ruins",
-            detail = "Trap Pod S, or SP set to Reptile. Luca: any chapter. Zanarkand Ruins: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Reptile.\nLuca: any chapter\nZanarkand Ruins: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_gold_elemental",
             title = "Gold Elemental",
-            location = "Luca, Djose Temple, Thunder Plains, Macalania Woods",
-            detail = "Trap Pod S, or SP set to Elemental. Luca: any chapter. Djose Temple, Thunder Plains, Macalania Woods: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Elemental.\nLuca: any chapter\nDjose Temple: Ch. 1, 2\nThunder Plains: Ch. 1, 2\nMacalania Woods: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_goon",
             title = "Goon",
-            location = "Luca, Guadosalam",
-            detail = "Trap Pod S, or SP set to Humanoid. Luca: any chapter. Guadosalam: Ch. 1, 2 (SP only in Ch. 1).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Humanoid.\nLuca: any chapter\nGuadosalam: Ch. 1, 2 (SP only in Ch. 1)",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -272,8 +272,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_haizhe",
             title = "Haizhe",
-            location = "Luca, Macalania Woods",
-            detail = "Trap Pod S. Luca: any chapter. Macalania Woods: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S.\nLuca: any chapter\nMacalania Woods: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -293,8 +293,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_killer_hound",
             title = "Killer Hound",
-            location = "Luca, Bikanel Desert",
-            detail = "Trap Pod S, or SP set to Lupine. Luca: any chapter. Bikanel Desert: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Lupine.\nLuca: any chapter\nBikanel Desert: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -314,8 +314,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_machina_hunter",
             title = "Machina Hunter",
-            location = "Luca, Bikanel Desert",
-            detail = "Trap Pod S, or SP set to Machina. Luca: Ch. 2 to 5. Bikanel Desert: Ch. 2 to 5 (S stops in Ch. 5 once Cactuar Hollow opens).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Machina.\nLuca: Ch. 2 to 5\nBikanel Desert: Ch. 2 to 5 (S stops in Ch. 5 once Cactuar Hollow opens)",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -328,8 +328,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_machina_ranger",
             title = "Machina Ranger",
-            location = "Luca, Mi'ihen Highroad",
-            detail = "Trap Pod S, or SP set to Machina. Luca: Ch. 3 to 5. Mi'ihen Highroad: Ch. 3 to 5 (S only in Ch. 3, 4).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Machina.\nLuca: Ch. 3 to 5\nMi'ihen Highroad: Ch. 3 to 5 (S only in Ch. 3, 4)",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -363,36 +363,36 @@ object Creatures {
         ReferenceItem(
             id = "creature_mycotoxin",
             title = "Mycotoxin",
-            location = "Luca, Mi'ihen Highroad, Zanarkand Ruins",
-            detail = "Trap Pod S, or SP set to Fungus. Luca, Zanarkand Ruins: Ch. 3 to 5. Mi'ihen Highroad: Ch. 3 to 5 (S stops in Ch. 5 once the Fiend Colony opens). Holds an aeon fragment.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Fungus.\nLuca: Ch. 3 to 5\nMi'ihen Highroad: Ch. 3 to 5 (S stops in Ch. 5 once the Fiend Colony opens)\nZanarkand Ruins: Ch. 3 to 5\nHolds an aeon fragment.",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_peregrine",
             title = "Peregrine",
-            location = "Luca, Mi'ihen Highroad, Calm Lands",
-            detail = "Trap Pod S, or SP set to Bird. Luca: Ch. 2 to 5. Mi'ihen Highroad: Ch. 2 to 5 (S stops in Ch. 5 once the Fiend Colony opens). Calm Lands: Ch. 2 to 4 (SP only in Ch. 2).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Bird.\nLuca: Ch. 2 to 5\nMi'ihen Highroad: Ch. 2 to 5 (S stops in Ch. 5 once the Fiend Colony opens)\nCalm Lands: Ch. 2 to 4 (SP only in Ch. 2)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_recoil",
             title = "Recoil",
-            location = "Luca, Guadosalam",
-            detail = "Trap Pod S, or SP set to Bandoleer. Luca: any chapter. Guadosalam: any chapter (SP only in Ch. 1).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Bandoleer.\nLuca: any chapter\nGuadosalam: any chapter (SP only in Ch. 1)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_red_elemental",
             title = "Red Elemental",
-            location = "Kilika Island, Luca, Mushroom Rock Road, Thunder Plains, Macalania Woods",
-            detail = "Trap Pod S, or SP set to Elemental. Kilika Island, Luca: any chapter. Mushroom Rock Road, Macalania Woods: Ch. 1, 2. Thunder Plains: Ch. 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Elemental.\nKilika Island: any chapter\nLuca: any chapter\nMushroom Rock Road: Ch. 1, 2\nThunder Plains: Ch. 2\nMacalania Woods: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_sahagin",
             title = "Sahagin",
-            location = "Besaid Island, Luca",
-            detail = "Trap Pod S, or SP set to Sahagin/Dinofish. Besaid Island: Ch. 1 to 4. Luca: any chapter.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Sahagin/Dinofish.\nBesaid Island: Ch. 1 to 4\nLuca: any chapter",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -405,29 +405,29 @@ object Creatures {
         ReferenceItem(
             id = "creature_sallet",
             title = "Sallet",
-            location = "Besaid Island, Luca, Djose Temple, Macalania Woods",
-            detail = "Trap Pod S, or SP set to Helm. Besaid Island, Djose Temple, Macalania Woods: Ch. 1, 2. Luca: any chapter.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Helm.\nBesaid Island: Ch. 1, 2\nLuca: any chapter\nDjose Temple: Ch. 1, 2\nMacalania Woods: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_she_goon",
             title = "She-Goon",
-            location = "Luca, Guadosalam",
-            detail = "Trap Pod S, or SP set to Humanoid. Luca: any chapter. Guadosalam: Ch. 1, 2 (SP only in Ch. 1).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Humanoid.\nLuca: any chapter\nGuadosalam: Ch. 1, 2 (SP only in Ch. 1)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_skink",
             title = "Skink",
-            location = "Luca, Djose Temple, Bevelle",
-            detail = "Trap Pod S, or SP set to Reptile. Luca: Ch. 2 to 5. Djose Temple: Ch. 3 to 5 (S stops in Ch. 5 once you enter the Farplane). Bevelle: Ch. 2 to 5 (S stops in Ch. 5 once you start the Via Infinito).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Reptile.\nLuca: Ch. 2 to 5\nDjose Temple: Ch. 3 to 5 (S stops in Ch. 5 once you enter the Farplane)\nBevelle: Ch. 2 to 5 (S stops in Ch. 5 once you start the Via Infinito)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_tindalos",
             title = "Tindalos",
-            location = "Besaid Island, Djose Temple",
-            detail = "Trap Pod S, or SP set to Lupine. Besaid Island: Ch. 5. Djose Temple: Ch. 5 (after you enter the Farplane).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Lupine.\nBesaid Island: Ch. 5\nDjose Temple: Ch. 5 (after you enter the Farplane)",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -440,8 +440,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_varan",
             title = "Varan",
-            location = "Moonflow, Calm Lands",
-            detail = "Trap Pod S, or SP set to Imp/Revenant. Moonflow: Ch. 3 to 5. Calm Lands: Ch. 3 to 5 (S stops in Ch. 5 once the Ruin Depths open).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Imp/Revenant.\nMoonflow: Ch. 3 to 5\nCalm Lands: Ch. 3 to 5 (S stops in Ch. 5 once the Ruin Depths open)",
             section = "Small fiends"
         )
     )
@@ -450,15 +450,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_vertigo",
             title = "Vertigo",
-            location = "Luca, Macalania Woods, Bevelle",
-            detail = "Trap Pod S, or SP set to Evil Eye. Luca: Ch. 2 to 5. Macalania Woods: Ch. 3 to 5. Bevelle: Ch. 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Evil Eye.\nLuca: Ch. 2 to 5\nMacalania Woods: Ch. 3 to 5\nBevelle: Ch. 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_vespa",
             title = "Vespa",
-            location = "Calm Lands, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Wasp. Calm Lands: Ch. 2 to 5 (S stops in Ch. 5 once the Ruin Depths open). Mt. Gagazet: Ch. 3 to 5.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Wasp.\nCalm Lands: Ch. 2 to 5 (S stops in Ch. 5 once the Ruin Depths open)\nMt. Gagazet: Ch. 3 to 5",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -471,29 +471,29 @@ object Creatures {
         ReferenceItem(
             id = "creature_white_elemental",
             title = "White Elemental",
-            location = "Luca, Zanarkand Ruins",
-            detail = "Trap Pod S, or SP set to Elemental. Luca: any chapter. Zanarkand Ruins: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Elemental.\nLuca: any chapter\nZanarkand Ruins: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_white_fang",
             title = "White Fang",
-            location = "Luca, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Lupine. Luca: any chapter. Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Lupine.\nLuca: any chapter\nMt. Gagazet: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_wild_wolf",
             title = "Wild Wolf",
-            location = "Luca, Mi'ihen Highroad, Calm Lands",
-            detail = "Trap Pod S, or SP set to Lupine. Luca: any chapter. Mi'ihen Highroad: Ch. 1, 2. Calm Lands: Ch. 1 to 4 (SP only in Ch. 1, 2).",
+            location = "",
+            detail = "Trap Pod S, or SP set to Lupine.\nLuca: any chapter\nMi'ihen Highroad: Ch. 1, 2\nCalm Lands: Ch. 1 to 4 (SP only in Ch. 1, 2)",
             section = "Small fiends"
         ),
         ReferenceItem(
             id = "creature_yellow_elemental",
             title = "Yellow Elemental",
-            location = "Luca, Mt. Gagazet",
-            detail = "Trap Pod S, or SP set to Elemental. Luca: any chapter. Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod S, or SP set to Elemental.\nLuca: any chapter\nMt. Gagazet: Ch. 1, 2",
             section = "Small fiends"
         ),
         ReferenceItem(
@@ -534,15 +534,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_balivarha",
             title = "Balivarha",
-            location = "Moonflow, Thunder Plains, Mt. Gagazet",
-            detail = "Trap Pod M, or SP set to Ruminant. Moonflow, Mt. Gagazet: Ch. 3 to 5 (after you release Spine Drake). Thunder Plains: Ch. 3 to 5 (after you release Spine Drake; M stops in Ch. 5 once the New Cave opens).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Ruminant.\nMoonflow: Ch. 3 to 5 (after you release Spine Drake)\nThunder Plains: Ch. 3 to 5 (after you release Spine Drake; M stops in Ch. 5 once the New Cave opens)\nMt. Gagazet: Ch. 3 to 5 (after you release Spine Drake)",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_barong",
             title = "Barong",
-            location = "Luca, Bevelle",
-            detail = "Trap Pod M, or SP set to Blade. Luca: Ch. 2 to 5. Bevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Blade.\nLuca: Ch. 2 to 5\nBevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito)",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -562,29 +562,29 @@ object Creatures {
         ReferenceItem(
             id = "creature_bolt_drake",
             title = "Bolt Drake",
-            location = "Luca, Thunder Plains, Bikanel Desert",
-            detail = "Trap Pod M, or SP set to Drake. Luca: any chapter. Thunder Plains: Ch. 2 to 5 (M stops in Ch. 5 once the New Cave opens). Bikanel Desert: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Drake.\nLuca: any chapter\nThunder Plains: Ch. 2 to 5 (M stops in Ch. 5 once the New Cave opens)\nBikanel Desert: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_bomb",
             title = "Bomb",
-            location = "Luca, Mt. Gagazet",
-            detail = "Trap Pod M, or SP set to Bomb. Luca: any chapter. Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Bomb.\nLuca: any chapter\nMt. Gagazet: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_cephalotus",
             title = "Cephalotus",
-            location = "Besaid Island, Luca, Mi'ihen Highroad",
-            detail = "Trap Pod M, or SP set to Plant. Besaid Island, Luca: Ch. 3 to 5. Mi'ihen Highroad: Ch. 3 to 5 (M stops in Ch. 5 once the Fiend Colony opens).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Plant.\nBesaid Island: Ch. 3 to 5\nLuca: Ch. 3 to 5\nMi'ihen Highroad: Ch. 3 to 5 (M stops in Ch. 5 once the Fiend Colony opens)",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_coeurl",
             title = "Coeurl",
-            location = "Besaid Island, Luca, Calm Lands",
-            detail = "Trap Pod M, or SP set to Chimera/Coeurl. Besaid Island: Ch. 1 to 4. Luca: any chapter. Calm Lands: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Chimera/Coeurl.\nBesaid Island: Ch. 1 to 4\nLuca: any chapter\nCalm Lands: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -611,8 +611,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_detonator",
             title = "Detonator",
-            location = "Luca, Bevelle",
-            detail = "Trap Pod M, or SP set to Bomb. Luca: Ch. 2 to 5. Bevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Bomb.\nLuca: Ch. 2 to 5\nBevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito)",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -625,8 +625,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_dolmen",
             title = "Dolmen",
-            location = "Kilika Island, Djose Temple",
-            detail = "Trap Pod M. Kilika Island: Ch. 5 (after you release Tomb). Djose Temple: Ch. 5 (after you release Tomb; gone once you enter the Farplane).",
+            location = "",
+            detail = "Trap Pod M.\nKilika Island: Ch. 5 (after you release Tomb)\nDjose Temple: Ch. 5 (after you release Tomb; gone once you enter the Farplane)",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -639,8 +639,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_flan_rojo",
             title = "Flan Rojo",
-            location = "Besaid Island, Luca",
-            detail = "Trap Pod M, or SP set to Flan. Besaid Island: Ch. 3, 4. Luca: Ch. 3 to 5.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Flan.\nBesaid Island: Ch. 3, 4\nLuca: Ch. 3 to 5",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -653,22 +653,22 @@ object Creatures {
         ReferenceItem(
             id = "creature_greater_drake",
             title = "Greater Drake",
-            location = "Luca, Djose Temple, Mt. Gagazet",
-            detail = "Trap Pod M, or SP set to Drake. Luca, Mt. Gagazet: Ch. 3 to 5. Djose Temple: Ch. 3 to 5 (M stops in Ch. 5 once you enter the Farplane).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Drake.\nLuca: Ch. 3 to 5\nDjose Temple: Ch. 3 to 5 (M stops in Ch. 5 once you enter the Farplane)\nMt. Gagazet: Ch. 3 to 5",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_guard_machina",
             title = "Guard Machina",
-            location = "Luca, Bikanel Desert",
-            detail = "Trap Pod M, or SP set to Machina. Luca: Ch. 2 to 5. Bikanel Desert: Ch. 2 to 5 (M stops in Ch. 5 once Cactuar Hollow opens).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Machina.\nLuca: Ch. 2 to 5\nBikanel Desert: Ch. 2 to 5 (M stops in Ch. 5 once Cactuar Hollow opens)",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_gucumatz",
             title = "Gucumatz",
-            location = "Mushroom Rock Road, Thunder Plains, Bikanel Desert, Zanarkand Ruins",
-            detail = "Trap Pod M, or SP set to Basilisk. Mushroom Rock Road, Zanarkand Ruins: Ch. 3 to 5. Thunder Plains: Ch. 3 to 5 (M stops in Ch. 5 once the New Cave opens). Bikanel Desert: Ch. 3 to 5 (M stops in Ch. 5 once Cactuar Hollow opens).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Basilisk.\nMushroom Rock Road: Ch. 3 to 5\nThunder Plains: Ch. 3 to 5 (M stops in Ch. 5 once the New Cave opens)\nBikanel Desert: Ch. 3 to 5 (M stops in Ch. 5 once Cactuar Hollow opens)\nZanarkand Ruins: Ch. 3 to 5",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -681,15 +681,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_haunt",
             title = "Haunt",
-            location = "Kilika Island, Luca, Djose Temple",
-            detail = "Trap Pod M, or SP set to Imp/Revenant. Kilika Island, Djose Temple: Ch. 3, 4. Luca: Ch. 3 to 5.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Imp/Revenant.\nKilika Island: Ch. 3, 4\nLuca: Ch. 3 to 5\nDjose Temple: Ch. 3, 4",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_hrimthurs",
             title = "Hrimthurs",
-            location = "Luca, Bikanel Desert",
-            detail = "Trap Pod M, or SP set to Ogre/Iron Giant. Luca: any chapter. Bikanel Desert: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Ogre/Iron Giant.\nLuca: any chapter\nBikanel Desert: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -702,8 +702,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_iron_giant",
             title = "Iron Giant",
-            location = "Besaid Island, Luca, Mi'ihen Highroad",
-            detail = "Trap Pod M, or SP set to Ogre/Iron Giant. Besaid Island, Mi'ihen Highroad: Ch. 1, 2. Luca: any chapter.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Ogre/Iron Giant.\nBesaid Island: Ch. 1, 2\nLuca: any chapter\nMi'ihen Highroad: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -739,8 +739,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_lesser_drake",
             title = "Lesser Drake",
-            location = "Luca, Thunder Plains, Bikanel Desert",
-            detail = "Trap Pod M, or SP set to Drake. Luca: any chapter. Thunder Plains: Ch. 1, 2. Bikanel Desert: Ch. 2 to 5 (M stops in Ch. 5 once Cactuar Hollow opens).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Drake.\nLuca: any chapter\nThunder Plains: Ch. 1, 2\nBikanel Desert: Ch. 2 to 5 (M stops in Ch. 5 once Cactuar Hollow opens)",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -776,8 +776,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_nashorn",
             title = "Nashorn",
-            location = "Luca, Calm Lands, Zanarkand Ruins",
-            detail = "Trap Pod M, or SP set to Ruminant. Luca, Zanarkand Ruins: any chapter. Calm Lands: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Ruminant.\nLuca: any chapter\nCalm Lands: Ch. 1, 2\nZanarkand Ruins: any chapter",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -790,36 +790,36 @@ object Creatures {
         ReferenceItem(
             id = "creature_protochimera",
             title = "Protochimera",
-            location = "Kilika Island, Luca, Moonflow, Mt. Gagazet",
-            detail = "Trap Pod M, or SP set to Chimera/Coeurl. Kilika Island, Mt. Gagazet: Ch. 1, 2. Luca, Moonflow: any chapter.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Chimera/Coeurl.\nKilika Island: Ch. 1, 2\nLuca: any chapter\nMoonflow: any chapter\nMt. Gagazet: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_purpurea",
             title = "Purpurea",
-            location = "Besaid Island, Luca, Mi'ihen Highroad",
-            detail = "Trap Pod M, or SP set to Plant. Besaid Island, Mi'ihen Highroad: Ch. 1, 2. Luca: any chapter.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Plant.\nBesaid Island: Ch. 1, 2\nLuca: any chapter\nMi'ihen Highroad: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_quadricorn",
             title = "Quadricorn",
-            location = "Luca, Mi'ihen Highroad, Moonflow",
-            detail = "Trap Pod M, or SP set to Ruminant. Luca: any chapter. Mi'ihen Highroad, Moonflow: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Ruminant.\nLuca: any chapter\nMi'ihen Highroad: Ch. 1, 2\nMoonflow: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_queen_coeurl",
             title = "Queen Coeurl",
-            location = "Kilika Island, Luca",
-            detail = "Trap Pod M, or SP set to Chimera/Coeurl. Kilika Island: Ch. 3 to 5 (M only in Ch. 3, 4). Luca: Ch. 3 to 5.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Chimera/Coeurl.\nKilika Island: Ch. 3 to 5 (M only in Ch. 3, 4)\nLuca: Ch. 3 to 5",
             section = "Medium fiends"
         ),
         ReferenceItem(
             id = "creature_rhyos",
             title = "Rhyos",
-            location = "Luca, Thunder Plains, Macalania Woods, Mt. Gagazet",
-            detail = "Trap Pod M, or SP set to Chimera/Coeurl. Luca, Mt. Gagazet: Ch. 3 to 5. Thunder Plains: Ch. 5 (after the New Cave is cleared). Macalania Woods: Ch. 3 to 5 (M only in Ch. 3, 4).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Chimera/Coeurl.\nLuca: Ch. 3 to 5\nThunder Plains: Ch. 5 (after the New Cave is cleared)\nMacalania Woods: Ch. 3 to 5 (M only in Ch. 3, 4)\nMt. Gagazet: Ch. 3 to 5",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -839,8 +839,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_takouba",
             title = "Takouba",
-            location = "Luca, Moonflow, Mt. Gagazet",
-            detail = "Trap Pod M, or SP set to Blade. Luca: any chapter. Moonflow, Mt. Gagazet: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Blade.\nLuca: any chapter\nMoonflow: Ch. 1, 2\nMt. Gagazet: Ch. 1, 2",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -867,8 +867,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_xiphactinus",
             title = "Xiphactinus",
-            location = "Luca, Moonflow",
-            detail = "Trap Pod M, or SP set to Sahagin/Dinofish. Luca: any chapter. Moonflow: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod M, or SP set to Sahagin/Dinofish.\nLuca: any chapter\nMoonflow: Ch. 1, 2",
             section = "Medium fiends"
         )
     )
@@ -886,8 +886,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_yac_62",
             title = "YAC-62",
-            location = "Luca, Bevelle",
-            detail = "Trap Pod M, or SP set to Defender/Mech. Luca: Ch. 2 to 5. Bevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Defender/Mech.\nLuca: Ch. 2 to 5\nBevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito)",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -902,8 +902,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_yau_71",
             title = "YAU-71",
-            location = "Kilika Island, Luca, Bevelle",
-            detail = "Trap Pod M, or SP set to Defender/Mech. Kilika Island: Ch. 5. Luca: Ch. 2 to 5. Bevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito).",
+            location = "",
+            detail = "Trap Pod M, or SP set to Defender/Mech.\nKilika Island: Ch. 5\nLuca: Ch. 2 to 5\nBevelle: Ch. 3 to 5 (M stops in Ch. 5 once you start the Via Infinito)",
             section = "Medium fiends"
         ),
         ReferenceItem(
@@ -925,8 +925,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_adamantoise",
             title = "Adamantoise",
-            location = "Luca, Calm Lands",
-            detail = "Trap Pod L. Luca: Ch. 5. Calm Lands: any chapter (gone once the Ruin Depths open).",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nCalm Lands: any chapter (gone once the Ruin Depths open)",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -960,15 +960,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_behemoth",
             title = "Behemoth",
-            location = "Luca, Zanarkand Ruins",
-            detail = "Trap Pod L. Luca: Ch. 5. Zanarkand Ruins: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nZanarkand Ruins: Ch. 1, 2",
             section = "Large fiends"
         ),
         ReferenceItem(
             id = "creature_boris",
             title = "Boris",
-            location = "Luca, Mt. Gagazet",
-            detail = "Trap Pod L. Luca: Ch. 5. Mt. Gagazet: any chapter.",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nMt. Gagazet: any chapter",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -981,8 +981,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_chocobo_eater",
             title = "Chocobo Eater",
-            location = "Luca, Mi'ihen Highroad",
-            detail = "Trap Pod L. Luca: Ch. 5. Mi'ihen Highroad: Ch. 2 to 5.",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nMi'ihen Highroad: Ch. 2 to 5",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1023,8 +1023,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_flame_dragon",
             title = "Flame Dragon",
-            location = "Besaid Island, Luca",
-            detail = "Trap Pod L. Besaid Island: Ch. 1 to 4. Luca: Ch. 5. Holds an aeon fragment.",
+            location = "",
+            detail = "Trap Pod L.\nBesaid Island: Ch. 1 to 4\nLuca: Ch. 5\nHolds an aeon fragment.",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1044,8 +1044,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_guardian_beast",
             title = "Guardian Beast",
-            location = "Luca, Zanarkand Ruins",
-            detail = "Trap Pod L. Luca: Ch. 5. Zanarkand Ruins: Ch. 2 to 5.",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nZanarkand Ruins: Ch. 2 to 5",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1086,8 +1086,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_machina_panzer",
             title = "Machina Panzer",
-            location = "Luca, Thunder Plains",
-            detail = "Trap Pod L. Luca: Ch. 5 (after you release YSLS-Zero). Thunder Plains: any chapter (after you release YSLS-Zero).",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5 (after you release YSLS-Zero)\nThunder Plains: any chapter (after you release YSLS-Zero)",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1100,15 +1100,15 @@ object Creatures {
         ReferenceItem(
             id = "creature_malboro",
             title = "Malboro",
-            location = "Besaid Island, Luca, Thunder Plains",
-            detail = "Trap Pod L. Besaid Island: Ch. 3, 4. Luca: Ch. 5. Thunder Plains: Ch. 3 to 5 (gone in Ch. 5 once the New Cave opens).",
+            location = "",
+            detail = "Trap Pod L.\nBesaid Island: Ch. 3, 4\nLuca: Ch. 5\nThunder Plains: Ch. 3 to 5 (gone in Ch. 5 once the New Cave opens)",
             section = "Large fiends"
         ),
         ReferenceItem(
             id = "creature_ochu",
             title = "Ochu",
-            location = "Luca, Thunder Plains",
-            detail = "Trap Pod L. Luca: Ch. 5. Thunder Plains: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nThunder Plains: Ch. 1, 2",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1130,8 +1130,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_rukh",
             title = "Rukh",
-            location = "Djose Temple, Mt. Gagazet",
-            detail = "Trap Pod L. Djose Temple: Ch. 3 to 5 (gone in Ch. 5 once you enter the Farplane). Mt. Gagazet: Ch. 2 to 5.",
+            location = "",
+            detail = "Trap Pod L.\nDjose Temple: Ch. 3 to 5 (gone in Ch. 5 once you enter the Farplane)\nMt. Gagazet: Ch. 2 to 5",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1144,8 +1144,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_shantak",
             title = "Shantak",
-            location = "Luca, Mi'ihen Highroad",
-            detail = "Trap Pod L. Luca: Ch. 5. Mi'ihen Highroad: Ch. 1, 2.",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nMi'ihen Highroad: Ch. 1, 2",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1158,8 +1158,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_stalwart",
             title = "Stalwart",
-            location = "Kilika Island, Luca, Thunder Plains",
-            detail = "Trap Pod L. Kilika Island, Thunder Plains: Ch. 1, 2. Luca: Ch. 5.",
+            location = "",
+            detail = "Trap Pod L.\nKilika Island: Ch. 1, 2\nLuca: Ch. 5\nThunder Plains: Ch. 1, 2",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1181,8 +1181,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_zu",
             title = "Zu",
-            location = "Luca, Mi'ihen Highroad, Bikanel Desert",
-            detail = "Trap Pod L. Luca: Ch. 5. Mi'ihen Highroad: Ch. 3 to 5. Bikanel Desert: any chapter (gone in Ch. 5 once Cactuar Hollow opens).",
+            location = "",
+            detail = "Trap Pod L.\nLuca: Ch. 5\nMi'ihen Highroad: Ch. 3 to 5\nBikanel Desert: any chapter (gone in Ch. 5 once Cactuar Hollow opens)",
             section = "Large fiends"
         ),
         ReferenceItem(
@@ -1195,8 +1195,8 @@ object Creatures {
         ReferenceItem(
             id = "creature_buddy",
             title = "Buddy",
-            location = "Besaid Island, Kilika Island, Djose Temple, Mt. Gagazet",
-            detail = "Trap Pod SP set to Humanoid. Besaid Island, Kilika Island, Djose Temple: Ch. 3. Mt. Gagazet: Ch. 4, 5.",
+            location = "",
+            detail = "Trap Pod SP set to Humanoid.\nBesaid Island: Ch. 3\nKilika Island: Ch. 3\nDjose Temple: Ch. 3\nMt. Gagazet: Ch. 4, 5",
             section = "People"
         ),
         ReferenceItem(

@@ -30,14 +30,17 @@ class ReferenceDataTest {
     @Test
     fun `text is plain ASCII, so no long dashes or curly quotes slip in`() {
         categories.flatMap(::texts).forEach { (id, text) ->
-            assertTrue("$id: $text", text.all { it.code in 32..126 })
+            assertTrue("$id: $text", text.all { it.code in 32..126 || it == '\n' })
         }
     }
 
     @Test
     fun `text has no stray spacing or doubled punctuation`() {
         val slips = Regex("""  |\.\.|,,| [.,;:]|\.;|;\.|^\s|\s$""")
-        val found = categories.flatMap(::texts).filter { (_, text) -> slips.containsMatchIn(text) }
+        // Line by line, since a detail can give each place its own line. None may be empty.
+        val found = categories.flatMap(::texts).filter { (_, text) ->
+            text.isNotEmpty() && text.lines().any { it.isEmpty() || slips.containsMatchIn(it) }
+        }
         assertEquals(emptyList<Pair<String, String>>(), found)
     }
 
