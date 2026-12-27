@@ -27,6 +27,7 @@ import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SportsKabaddi
 import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.Storefront
 import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material.icons.filled.VpnKey
@@ -49,6 +50,7 @@ import com.safemode.safekeepingforffx2.data.reference.GarmentGrids
 import com.safemode.safekeepingforffx2.data.reference.Bribes
 import com.safemode.safekeepingforffx2.data.reference.ItemList
 import com.safemode.safekeepingforffx2.data.reference.KeyItems
+import com.safemode.safekeepingforffx2.data.reference.Shops
 import com.safemode.safekeepingforffx2.data.reference.SideQuests
 import com.safemode.safekeepingforffx2.data.reference.StoryCompletion
 import com.safemode.safekeepingforffx2.data.reference.Trophies
@@ -177,6 +179,7 @@ val drawerLayout: List<DrawerEntry> = listOf(
         destinations = listOf(
             Ffx2Destination.MixCalculator,
             Ffx2Destination.Checklist(Bribes.category, Icons.Filled.Payments),
+            Ffx2Destination.Checklist(Shops.category, Icons.Filled.Storefront),
             Ffx2Destination.Checklist(ItemList.category, Icons.Filled.Inventory2),
             Ffx2Destination.Checklist(AutoAbilities.category, Icons.Filled.Build)
         ),

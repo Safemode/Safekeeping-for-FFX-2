@@ -275,22 +275,22 @@ object Accessories {
         ReferenceItem(
             id = "accessory_icy_gleam",
             title = "Icy Gleam",
-            location = "Chest, Steal, Prize",
-            detail = "Ice added to attacks, Strength +8. Chest: Macalania Woods (Ch. 2). Steal: Garik Ronso. Prize: Tower Calibration (Thunder Plains); Level 3 chocobo to Mt. Gagazet.",
+            location = "Chest, Shop, Steal, Prize",
+            detail = "Ice added to attacks, Strength +8. Chest: Macalania Woods (Ch. 2). Shop: Lake Macalania (Al Bhed shop, not Ch. 4), 3,000 gil. Steal: Garik Ronso. Prize: Tower Calibration (Thunder Plains); Level 3 chocobo to Mt. Gagazet.",
             section = "Elements"
         ),
         ReferenceItem(
             id = "accessory_white_ring",
             title = "White Ring",
-            location = "Chest, Drop, Steal, Prize",
-            detail = "Ice damage halved, gives Blizzard, Magic +4. Chest: Floating Ruins (Ch. 1, opening mission); Macalania Woods (Ch. 1); Cavern of the Stolen Fayth (Ch. 3). Drop: Protean Gel. Steal: Amorphous Gel. Prize: Tower Calibration (Thunder Plains); Level 2 chocobo to Mt. Gagazet.",
+            location = "Chest, Shop, Drop, Steal, Prize",
+            detail = "Ice damage halved, gives Blizzard, Magic +4. Chest: Floating Ruins (Ch. 1, opening mission); Macalania Woods (Ch. 1); Cavern of the Stolen Fayth (Ch. 3). Shop: Lake Macalania (Al Bhed shop, not Ch. 4), 3,000 gil. Drop: Protean Gel. Steal: Amorphous Gel. Prize: Tower Calibration (Thunder Plains); Level 2 chocobo to Mt. Gagazet.",
             section = "Elements"
         ),
         ReferenceItem(
             id = "accessory_nulfrost_ring",
             title = "NulFrost Ring",
-            location = "Chest, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Ice, gives Blizzara, Magic +6. Chest: Besaid Temple (Ch. 3); Macalania Woods (Ch. 3); Cavern of the Stolen Fayth (Ch. 5). Drop: Spine Drake; Spine Drake (Fiend Arena); Protean Gel. Steal: Spine Drake (Oversoul); Spine Drake (Fiend Arena); Protochimera (Oversoul). Bribe: Spine Drake. Prize: Tower Calibration (Thunder Plains); Level 4 chocobo to Mt. Gagazet.",
+            location = "Chest, Shop, Drop, Steal, Bribe, Prize",
+            detail = "Immune to Ice, gives Blizzara, Magic +6. Chest: Besaid Temple (Ch. 3); Macalania Woods (Ch. 3); Cavern of the Stolen Fayth (Ch. 5). Shop: Lake Macalania (Al Bhed shop, Ch. 3, 5), 8,000 gil. Drop: Spine Drake; Spine Drake (Fiend Arena); Protean Gel. Steal: Spine Drake (Oversoul); Spine Drake (Fiend Arena); Protochimera (Oversoul). Bribe: Spine Drake. Prize: Tower Calibration (Thunder Plains); Level 4 chocobo to Mt. Gagazet.",
             section = "Elements"
         ),
         ReferenceItem(

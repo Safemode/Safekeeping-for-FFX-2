@@ -19,6 +19,7 @@ fiend_tales
 garment_grids
 item_list
 key_items
+shops
 side_quests
 story_completion
 trophies
