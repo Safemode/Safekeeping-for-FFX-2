@@ -4,6 +4,31 @@ An offline checklist app for Final Fantasy X-2, covering the original PS2 releas
 
 No ads, no account and no internet access.
 
+## Screenshots
+
+<p>
+<img src="screenshots/home.png" alt="Home" width="200">
+<img src="screenshots/walkthrough.png" alt="Walkthrough" width="200">
+<img src="screenshots/story-completion.png" alt="Story Completion" width="200">
+<img src="screenshots/missables-timeline.png" alt="Missables Timeline" width="200">
+</p>
+
+<details>
+<summary>More screenshots</summary>
+
+<img src="screenshots/sidebar.png" alt="Side menu" width="200">
+<img src="screenshots/dressphere-abilities.png" alt="Dressphere Abilities" width="200">
+<img src="screenshots/garment-grids.png" alt="Garment Grids" width="200">
+<img src="screenshots/bestiary.png" alt="Shinra's Bestiary" width="200">
+<img src="screenshots/mix-calculator-combine.png" alt="Mix Calculator, combining two items" width="200">
+<img src="screenshots/mix-calculator-find-recipe.png" alt="Mix Calculator, finding a recipe" width="200">
+<img src="screenshots/bribes.png" alt="Bribes" width="200">
+<img src="screenshots/shops.png" alt="Shops" width="200">
+<img src="screenshots/favorites.png" alt="Favorites" width="200">
+<img src="screenshots/settings.png" alt="Settings" width="200">
+
+</details>
+
 ## What it tracks
 
 **Walkthrough**
