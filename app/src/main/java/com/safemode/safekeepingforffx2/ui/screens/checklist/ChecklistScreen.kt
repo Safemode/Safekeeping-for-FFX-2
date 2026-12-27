@@ -117,16 +117,20 @@ fun ChecklistScreen(
     val listState = rememberLazyListState()
 
     // Which groups are open, on a list whose groups fold. They all start closed, except on Story
-    // Completion, where the first unfinished stop is the one the player came for. Null until the
-    // list has loaded and that is known, and saved so a rotation keeps the arrangement.
+    // Completion and the walkthrough, where the first unfinished stop is the one the player came
+    // for. Null until the list has loaded and that is known, and saved so a rotation keeps the
+    // arrangement.
     var savedOpenSections by rememberSaveable { mutableStateOf<List<String>?>(null) }
     val openSections = savedOpenSections.orEmpty()
+    // That stop, until the list has been scrolled to it.
+    var stopToReach by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(state.isLoading) {
         if (state.isLoading || savedOpenSections != null) return@LaunchedEffect
-        savedOpenSections = listOfNotNull(
-            state.sections.values.firstOrNull { !it.isComplete }?.title
-                ?.takeIf { (state.tenths != null || category.isWalkthrough) && focusItemId == null }
-        )
+        val firstUnfinished = state.sections.values.firstOrNull { !it.isComplete }?.title
+            ?.takeIf { (state.tenths != null || category.isWalkthrough) && focusItemId == null }
+        savedOpenSections = listOfNotNull(firstUnfinished)
+        // With nothing above it, the list stays at the top, where the search field is.
+        stopToReach = firstUnfinished?.takeIf { it != state.visibleItems.firstOrNull()?.section }
     }
 
     /** The group waiting for a yes before it is ticked or unticked as a whole. */
@@ -216,6 +220,19 @@ fun ChecklistScreen(
         if (previous != null && previous != state.sort) {
             listState.scrollToItem(0)
         }
+    }
+
+    // Waits until the stop is open, or there might not be enough rows below it to scroll that far.
+    // Only once, so finishing the stop or closing it doesn't move the list.
+    val stopIndex = remember(rows, stopToReach) {
+        rows.indexOfFirst {
+            it is ChecklistRow.Section && it.title == stopToReach && it.expanded == true
+        }
+    }
+    LaunchedEffect(stopIndex >= 0) {
+        if (stopIndex < 0) return@LaunchedEffect
+        listState.scrollToItem(leadingItemCount + stopIndex)
+        stopToReach = null
     }
 
     // Whether the link this list was opened with has been followed. Saved, so that a rotation keeps the
