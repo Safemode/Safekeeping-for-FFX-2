@@ -1,3 +1,6 @@
+# The app's Feedback > Suggest an idea opens this form with version and source filled in from the
+# URL, matched by id. Keep those ids in step with
+# githubIssueUrl in FeedbackLinks.kt.
 name: Idea
 description: Something you'd like added or changed in the app, or game info that's missing
 title: "[IDEA] "

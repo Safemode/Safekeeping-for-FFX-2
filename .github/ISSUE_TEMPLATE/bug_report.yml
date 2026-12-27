@@ -1,3 +1,6 @@
+# The app's Feedback > Report a bug opens this form with version, source, android and device filled
+# in from the URL, matched by id. Keep those ids in step with
+# githubIssueUrl in FeedbackLinks.kt.
 name: Bug report
 description: Something in the app isn't working, or shows the wrong information
 title: "[BUG] "
