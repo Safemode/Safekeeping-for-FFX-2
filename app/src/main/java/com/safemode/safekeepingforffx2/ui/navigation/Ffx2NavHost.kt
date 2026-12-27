@@ -11,6 +11,7 @@ import com.safemode.safekeepingforffx2.ui.screens.checklist.ChecklistScreen
 import com.safemode.safekeepingforffx2.ui.screens.favorites.FavoritesScreen
 import com.safemode.safekeepingforffx2.ui.screens.home.HomeScreen
 import com.safemode.safekeepingforffx2.ui.screens.missables.MissablesTimelineScreen
+import com.safemode.safekeepingforffx2.ui.screens.mix.MixCalculatorScreen
 import com.safemode.safekeepingforffx2.ui.screens.settings.SettingsScreen
 import com.safemode.safekeepingforffx2.ui.components.HelpTip
 
@@ -131,6 +132,17 @@ fun Ffx2NavHost(
         }
 
         composable(Ffx2Destination.Settings.route) { SettingsScreen() }
+
+        composable(Ffx2Destination.MixCalculator.route) {
+            MixCalculatorScreen(
+                onBackHandlerChange = { handler ->
+                    onScreenBackHandlerChange(Ffx2Destination.MixCalculator.route, handler)
+                },
+                onHelpChange = { tips ->
+                    onScreenHelpChange(Ffx2Destination.MixCalculator.route, tips)
+                }
+            )
+        }
 
         // Every checklist category is the same screen with different data.
         checklistDestinations.forEach { destination ->
