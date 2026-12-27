@@ -30,7 +30,7 @@ object ItemList {
             id = "item_hi_potion",
             title = "Hi-Potion",
             location = "",
-            detail = "Restores 1,000 HP, one ally. Costs 500 gil. Every shop from Ch. 3 onward, except Guadosalam. Sells for 125 gil.",
+            detail = "Restores 1,000 HP, one ally. Costs 500 gil. Every shop from Ch. 3 onward, except Guadosalam. Before then, only O'aka on the Celsius. Sells for 125 gil.",
             section = "Recovery Items"
         ),
         ReferenceItem(
