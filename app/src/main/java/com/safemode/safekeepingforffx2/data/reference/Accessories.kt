@@ -559,7 +559,7 @@ object Accessories {
             id = "accessory_gris_gris_bag",
             title = "Gris-Gris Bag",
             location = "Shop, Drop, Bribe",
-            detail = "Immune to Curse, Defense +4, Magic Defense +4. Shop: Guadosalam (Ch. 3), 4,000 gil; Bikanel Oasis (Ch. 3, 5), 4,000 gil. Drop: Bahamut; Dolmen. Bribe: Dolmen (21,280 Gil x2).",
+            detail = "Immune to Curse, Defense +4, Magic Defense +4. Shop: Guadosalam (Ch. 3), 4,000 gil; Bikanel Oasis (Ch. 3, 5), 4,000 gil. Drop: Bahamut; Dolmen. Bribe: Dolmen.",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -587,7 +587,7 @@ object Accessories {
             id = "accessory_dragonfly_orb",
             title = "Dragonfly Orb",
             location = "Shop, Drop, Steal, Bribe, Prize",
-            detail = "Immune to Stop, Defense +4, Magic Defense +4. Shop: Bikanel Oasis (Ch. 3, 5), 4,000 gil. Drop: Deep Haizhe (Oversoul); Aeshma. Steal: Deep Haizhe; Deep Haizhe (Fiend Arena). Bribe: Deep Haizhe (4,120 Gil x1); Deep Haizhe (Fiend Arena). Prize: Level 5 chocobo to Calm Lands.",
+            detail = "Immune to Stop, Defense +4, Magic Defense +4. Shop: Bikanel Oasis (Ch. 3, 5), 4,000 gil. Drop: Deep Haizhe (Oversoul); Aeshma. Steal: Deep Haizhe; Deep Haizhe (Fiend Arena). Bribe: Deep Haizhe; Deep Haizhe (Fiend Arena). Prize: Level 5 chocobo to Calm Lands.",
             section = "Status effects"
         ),
         ReferenceItem(
@@ -671,7 +671,7 @@ object Accessories {
             id = "accessory_defense_bracer",
             title = "Defense Bracer",
             location = "Chest, Steal, Bribe, Prize",
-            detail = "Always under Protect and Shell. Chest: Calm Lands (Ch. 5); Mega Tonberry Fiend Tale. Steal: Valefor (Fiend Arena). Bribe: Adamantoise (Oversoul); Ultima Weapon (137,200 Gil x8); Adamantortoise (Oversoul); Heavy Sallet (Oversoul); Chocobo Eater (Fiend Arena). Prize: Youth League Tournament (Fiend Arena).",
+            detail = "Always under Protect and Shell. Chest: Calm Lands (Ch. 5); Mega Tonberry Fiend Tale. Steal: Valefor (Fiend Arena). Bribe: Adamantoise (Oversoul); Ultima Weapon; Adamantortoise (Oversoul); Heavy Sallet (Oversoul); Chocobo Eater (Fiend Arena). Prize: Youth League Tournament (Fiend Arena).",
             section = "Status effects"
         ),
         ReferenceItem(

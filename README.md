@@ -27,6 +27,7 @@ No ads, no account and no internet access.
 
 **Tools & Reference**
 - Mix Calculator - what any two items make with the Alchemist's Mix, or every way to make a result.
+- Bribes - the gil each fiend takes and what it gives.
 - Item List and Auto-Abilities.
 
 ## How it works
