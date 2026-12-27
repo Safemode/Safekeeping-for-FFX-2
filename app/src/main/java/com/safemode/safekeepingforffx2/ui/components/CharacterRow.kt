@@ -7,53 +7,43 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.PlainTooltip
 import androidx.compose.material3.Text
-import androidx.compose.material3.TooltipAnchorPosition
-import androidx.compose.material3.TooltipBox
-import androidx.compose.material3.TooltipDefaults
-import androidx.compose.material3.rememberTooltipState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.safemode.safekeepingforffx2.data.reference.Gullwing
 
-/** Width of each unselected character's slot: room for its circle, and the tap target around it. */
-private val SLOT_WIDTH = 44.dp
-
-/** Height of every slot, so each one is a full-size tap target. */
+/** Smallest height of every slot, so each one is a full-size tap target. */
 private val SLOT_HEIGHT = 48.dp
 
-/** The coloured circle, and the height of the selected character's pill. */
-private val BADGE_SIZE = 32.dp
+/** Smallest height of a pill. It grows with the text size. */
+private val PILL_HEIGHT = 32.dp
 
-/** Outline on every badge, so a pale one (Rikku's yellow) still shows on a light theme. */
-private val BADGE_BORDER = 1.dp
+/** Outline on every pill, so a pale one (Rikku's yellow) still shows on a light theme. */
+private val PILL_BORDER = 1.dp
 
-/** A heavier outline on the selected pill, so the selection reads at a glance as well as by shape. */
+/** A heavier outline on the selected pill, which also has a check mark. */
 private val SELECTED_BORDER = 2.dp
 
 /**
- * The characters in one row, each one tap away. The selected one is a pill in their colour with their
- * name; the rest are circles in their own colour with their initial. Long-pressing a circle shows the
- * name. The row scrolls on anything too narrow for it.
+ * The characters in one row, each one tap away: a pill in their own colour with their name, and a
+ * check mark on the selected one. The row scrolls on anything too narrow for it.
  */
 @Composable
 fun CharacterRow(
@@ -65,81 +55,61 @@ fun CharacterRow(
         modifier = modifier
             .fillMaxWidth()
             .horizontalScroll(rememberScrollState())
-            .padding(horizontal = 8.dp)
+            .padding(horizontal = 12.dp)
             .selectableGroup(),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Gullwing.entries.forEach { character ->
             val isSelected = character == selected
-            val slot = Modifier
-                .height(SLOT_HEIGHT)
-                .selectable(
-                    selected = isSelected,
-                    onClick = { onSelect(character) },
-                    role = Role.RadioButton
-                )
-                .semantics { contentDescription = character.displayName }
-            if (isSelected) {
-                Box(modifier = slot.padding(horizontal = 4.dp), contentAlignment = Alignment.Center) {
-                    SelectedPill(character)
-                }
-            } else {
-                InitialCircle(character, modifier = slot)
+            Box(
+                modifier = Modifier
+                    .heightIn(min = SLOT_HEIGHT)
+                    .selectable(
+                        selected = isSelected,
+                        onClick = { onSelect(character) },
+                        role = Role.RadioButton
+                    )
+                    .padding(horizontal = 4.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                CharacterPill(character, isSelected)
             }
         }
     }
 }
 
-/** The selected character: a pill in their colour with their full name. */
 @Composable
-private fun SelectedPill(character: Gullwing) {
+private fun CharacterPill(character: Gullwing, isSelected: Boolean) {
     val color = character.badgeColor()
-    Box(
+    val contentColor = contentColorOn(color)
+    val borderWidth = if (isSelected) SELECTED_BORDER else PILL_BORDER
+    val borderColor =
+        if (isSelected) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.outline
+    Row(
         modifier = Modifier
-            .height(BADGE_SIZE)
+            .heightIn(min = PILL_HEIGHT)
             .background(color, CircleShape)
-            .border(SELECTED_BORDER, MaterialTheme.colorScheme.onSurface, CircleShape)
+            .border(borderWidth, borderColor, CircleShape)
             .padding(horizontal = 14.dp),
-        contentAlignment = Alignment.Center
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalAlignment = Alignment.CenterVertically
     ) {
+        if (isSelected) {
+            // The row already announces itself as selected.
+            Icon(
+                imageVector = Icons.Filled.Check,
+                contentDescription = null,
+                tint = contentColor,
+                modifier = Modifier.size(16.dp)
+            )
+        }
         Text(
             text = character.displayName,
             style = MaterialTheme.typography.labelLarge,
             fontWeight = FontWeight.SemiBold,
-            color = contentColorOn(color),
-            maxLines = 1,
-            modifier = Modifier.clearAndSetSemantics { }
+            color = contentColor,
+            maxLines = 1
         )
-    }
-}
-
-/** Any other character: a circle in their colour with their initial, named on long-press. */
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun InitialCircle(character: Gullwing, modifier: Modifier) {
-    val color = character.badgeColor()
-    TooltipBox(
-        positionProvider = TooltipDefaults.rememberTooltipPositionProvider(TooltipAnchorPosition.Above),
-        tooltip = { PlainTooltip { Text(character.displayName) } },
-        state = rememberTooltipState()
-    ) {
-        Box(modifier = modifier.size(SLOT_WIDTH, SLOT_HEIGHT), contentAlignment = Alignment.Center) {
-            Box(
-                modifier = Modifier
-                    .size(BADGE_SIZE)
-                    .background(color, CircleShape)
-                    .border(BADGE_BORDER, MaterialTheme.colorScheme.outline, CircleShape),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(
-                    text = character.displayName.take(1),
-                    style = MaterialTheme.typography.labelLarge,
-                    fontWeight = FontWeight.Bold,
-                    color = contentColorOn(color),
-                    modifier = Modifier.clearAndSetSemantics { }
-                )
-            }
-        }
     }
 }
 
