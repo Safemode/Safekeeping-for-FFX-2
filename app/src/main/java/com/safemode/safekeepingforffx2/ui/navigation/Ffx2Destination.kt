@@ -22,6 +22,7 @@ import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.MilitaryTech
 import androidx.compose.material.icons.filled.Movie
 import androidx.compose.material.icons.filled.Pets
+import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SportsKabaddi
 import androidx.compose.material.icons.filled.Star
@@ -79,6 +80,10 @@ sealed class Ffx2Destination(
      */
     data object MissablesTimeline :
         Ffx2Destination("missables_timeline", "Missables Timeline", Icons.Filled.Timeline)
+
+    /** A lookup tool rather than a list, so it isn't a [Checklist] and has nothing to track. */
+    data object MixCalculator :
+        Ffx2Destination("mix_calculator", "Mix Calculator", Icons.Filled.Science)
 
     class Checklist(
         val category: ChecklistCategory,
@@ -165,9 +170,10 @@ val drawerLayout: List<DrawerEntry> = listOf(
     ),
     DrawerEntry.Group(
         id = "reference",
-        label = "Reference",
+        label = "Tools & Reference",
         icon = Icons.Filled.Handyman,
         destinations = listOf(
+            Ffx2Destination.MixCalculator,
             Ffx2Destination.Checklist(ItemList.category, Icons.Filled.Inventory2),
             Ffx2Destination.Checklist(AutoAbilities.category, Icons.Filled.Build)
         ),

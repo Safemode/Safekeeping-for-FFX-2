@@ -25,7 +25,8 @@ No ads, no account and no internet access.
 **Fiends & Creatures**
 - Shinra's Bestiary by oversoul family, plus the Creature Creator: Creatures, Fiend Tales and Fiend Arena Cups.
 
-**Reference**
+**Tools & Reference**
+- Mix Calculator - what any two items make with the Alchemist's Mix, or every way to make a result.
 - Item List and Auto-Abilities.
 
 ## How it works

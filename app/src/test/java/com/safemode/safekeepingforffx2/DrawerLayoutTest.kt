@@ -52,6 +52,13 @@ class DrawerLayoutTest {
     }
 
     @Test
+    fun `the Mix Calculator sits with the lookups and is not a list`() {
+        assertEquals(listOf("Mix Calculator", "Item List", "Auto-Abilities"), labelsIn("reference"))
+        assertFalse(AllLists.categories.any { it.label == "Mix Calculator" })
+        assertEquals(Ffx2Destination.MixCalculator, destinationForRoute("mix_calculator"))
+    }
+
+    @Test
     fun `every screen appears once and Settings stays pinned outside the groups`() {
         assertEquals(drawerDestinations.size, drawerDestinations.map { it.route }.toSet().size)
         assertFalse(Ffx2Destination.Settings in drawerDestinations)
