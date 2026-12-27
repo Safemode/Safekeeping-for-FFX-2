@@ -5,6 +5,8 @@ import java.net.URLEncoder
 /** The address on the Play Store listing. Feedback email goes here. */
 const val FEEDBACK_EMAIL = "safemode.apps.gp@gmail.com"
 
+const val GITHUB_REPO_URL = "https://github.com/Safemode/Safekeeping-for-FFX-2"
+
 /** The Play Store app, which reports itself as the installer of anything installed from Play. */
 const val PLAY_STORE_PACKAGE = "com.android.vending"
 
@@ -92,3 +94,27 @@ fun playStoreWebUrl(packageName: String): String =
  * which mail apps leave as a literal plus, so spaces are put back as %20.
  */
 private fun encode(value: String): String = URLEncoder.encode(value, "UTF-8").replace("+", "%20")
+
+/** The two GitHub issue forms in .github/ISSUE_TEMPLATE. Their field ids must match these. */
+enum class IssueKind(val template: String) {
+    Bug("bug_report.yml"),
+    Idea("idea.yml")
+}
+
+/**
+ * The new-issue page for [kind], with the version and device fields already filled in. GitHub
+ * fills a form field from the query parameter named after its id.
+ */
+fun FeedbackInfo.githubIssueUrl(kind: IssueKind): String {
+    val fields = buildList {
+        add("template" to kind.template)
+        add("version" to appVersion)
+        add("source" to installSource)
+        if (kind == IssueKind.Bug) {
+            add("android" to androidVersion)
+            add("device" to device)
+        }
+    }
+    return "$GITHUB_REPO_URL/issues/new?" +
+        fields.joinToString("&") { (key, value) -> "$key=${encode(value)}" }
+}

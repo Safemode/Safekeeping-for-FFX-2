@@ -1,9 +1,11 @@
 package com.safemode.safekeepingforffx2
 
 import com.safemode.safekeepingforffx2.ui.feedback.FeedbackInfo
+import com.safemode.safekeepingforffx2.ui.feedback.IssueKind
 import com.safemode.safekeepingforffx2.ui.feedback.details
 import com.safemode.safekeepingforffx2.ui.feedback.device
 import com.safemode.safekeepingforffx2.ui.feedback.emailBody
+import com.safemode.safekeepingforffx2.ui.feedback.githubIssueUrl
 import com.safemode.safekeepingforffx2.ui.feedback.installSource
 import com.safemode.safekeepingforffx2.ui.feedback.installedFromPlay
 import com.safemode.safekeepingforffx2.ui.feedback.mailtoUri
@@ -11,6 +13,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.File
 
 /** What a feedback email or issue says about the app and phone, and the links that carry it. */
 class FeedbackLinksTest {
@@ -72,5 +75,43 @@ class FeedbackLinksTest {
         assertFalse(uri.contains('+'))
         assertFalse(uri.contains(' '))
         assertTrue(uri.contains("Installed%20from%3A%20Google%20Play"))
+    }
+
+    @Test
+    fun aBugReportFillsInTheVersionAndDevice() {
+        assertEquals(
+            "https://github.com/Safemode/Safekeeping-for-FFX-2/issues/new?template=bug_report.yml" +
+                "&version=1.2.8%20%28build%2055%29&source=Google%20Play" +
+                "&android=Android%2015%20%28API%2035%29&device=Google%20Pixel%208",
+            info.githubIssueUrl(IssueKind.Bug)
+        )
+    }
+
+    @Test
+    fun anIdeaFillsInOnlyTheVersion() {
+        assertEquals(
+            "https://github.com/Safemode/Safekeeping-for-FFX-2/issues/new?template=idea.yml" +
+                "&version=1.2.8%20%28build%2055%29&source=Google%20Play",
+            info.githubIssueUrl(IssueKind.Idea)
+        )
+    }
+
+    /**
+     * GitHub fills a form field from the query parameter named after its id, and silently ignores
+     * one that matches nothing, so every field the app fills must exist in its form.
+     */
+    @Test
+    fun everyFilledFieldExistsInItsIssueForm() {
+        val forms = generateSequence(File("").absoluteFile) { it.parentFile }
+            .map { File(it, ".github/ISSUE_TEMPLATE") }
+            .first { it.isDirectory }
+        IssueKind.entries.forEach { kind ->
+            val ids = Regex("""^\s+id:\s*(\S+)""", RegexOption.MULTILINE)
+                .findAll(File(forms, kind.template).readText()).map { it.groupValues[1] }.toSet()
+            info.githubIssueUrl(kind).substringAfter('?').split('&')
+                .map { it.substringBefore('=') }
+                .filter { it != "template" }
+                .forEach { assertTrue("${kind.template} has no field '$it'", it in ids) }
+        }
     }
 }

@@ -15,7 +15,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.BugReport
 import androidx.compose.material.icons.filled.Email
+import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.RateReview
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -35,7 +37,8 @@ import com.safemode.safekeepingforffx2.BuildConfig
 
 /**
  * Ways to send feedback, opened from the drawer and from Settings. The app has no internet access
- * and sends nothing itself: each option hands a filled-in draft to the mail app or the Play Store, and the player decides whether to send it. Rating is offered only to a Play install,
+ * and sends nothing itself: each option hands a filled-in draft to the mail app, the browser or the
+ * Play Store, and the player decides whether to send it. Rating is offered only to a Play install,
  * since a review can only be left for an app installed from Play.
  */
 @Composable
@@ -60,6 +63,24 @@ fun FeedbackDialog(onDismiss: () -> Unit) {
                     detail = FEEDBACK_EMAIL,
                     onClick = {
                         sendEmail(context, info)
+                        onDismiss()
+                    }
+                )
+                FeedbackOption(
+                    icon = Icons.Filled.BugReport,
+                    label = "Report a bug",
+                    detail = "On GitHub, needs an account",
+                    onClick = {
+                        openLink(context, info.githubIssueUrl(IssueKind.Bug))
+                        onDismiss()
+                    }
+                )
+                FeedbackOption(
+                    icon = Icons.Filled.Lightbulb,
+                    label = "Suggest an idea",
+                    detail = "On GitHub, needs an account",
+                    onClick = {
+                        openLink(context, info.githubIssueUrl(IssueKind.Idea))
                         onDismiss()
                     }
                 )
