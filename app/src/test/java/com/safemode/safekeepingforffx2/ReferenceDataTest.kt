@@ -90,6 +90,7 @@ class ReferenceDataTest {
         assertEquals(15, EpisodeCompletes.items.size)
         assertEquals(35, Trophies.items.size)
         assertEquals(131, Bestiary.items.size)
+        assertEquals(166, Bribes.items.size)
     }
 
     @Test

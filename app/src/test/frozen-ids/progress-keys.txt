@@ -6,6 +6,7 @@ bestiary
 blue_bullets_paine
 blue_bullets_rikku
 blue_bullets_yuna
+bribes
 campaign_replies
 creatures
 crimson_spheres
