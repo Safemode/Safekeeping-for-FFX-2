@@ -284,7 +284,7 @@ class ChecklistViewModel(
     private fun ChecklistItem.matches(query: String): Boolean {
         val needle = query.trim()
         if (needle.isEmpty()) return true
-        return sequenceOf(title, location, detail, section, tag, caution?.label)
+        return sequenceOf(title, location, detail, section, group, tag, caution?.label)
             .any { it?.contains(needle, ignoreCase = true) == true }
     }
 

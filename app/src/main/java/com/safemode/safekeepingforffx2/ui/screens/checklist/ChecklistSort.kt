@@ -43,7 +43,7 @@ enum class ChecklistSort(
 internal fun List<ChecklistItem>.inOrder(sort: ChecklistSort): List<ChecklistItem> = when (sort) {
     ChecklistSort.GROUPED -> this
     ChecklistSort.CHRONOLOGICAL -> sortedBy { it.storyStage?.ordinal ?: Int.MAX_VALUE }
-        .map { it.copy(section = it.storyStage?.label, tag = it.tag ?: it.shortSection) }
+        .map { it.copy(section = it.storyStage?.label, group = it.shortSection) }
 }
 
 /** "Floral Fallal - Right Pistil" is too wide for a badge; "Floral Fallal" is enough to go on. */

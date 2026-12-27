@@ -46,7 +46,14 @@ class ChecklistSortTest {
     fun `chronological order groups by stage and badges the group it came from`() {
         val tower = quests.inOrder(ChecklistSort.CHRONOLOGICAL).first { it.id == "side_tower_1" }
         assertEquals("Chapter 2 - Thunder Plains and Macalania Woods", tower.section)
-        assertEquals("Tower Calibration", tower.tag)
+        assertEquals("Tower Calibration", tower.group)
+    }
+
+    @Test
+    fun `chronological order badges the group even on an entry with a badge of its own`() {
+        val pair = quests.inOrder(ChecklistSort.CHRONOLOGICAL).first { it.id == "side_monkey_birch_sequoia" }
+        assertEquals("Operation: Monkey!", pair.group)
+        assertEquals("Pair 1", pair.tag)
     }
 
     @Test

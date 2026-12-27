@@ -98,9 +98,8 @@ fun SettingsScreen(
     // Picking comes first and the overwrite warning comes after, so the warning can name the file
     // that is about to replace everything - and backing out of the picker costs nothing.
     //
-    // Deliberately not filtered by type: Android doesn't know .sffx2, older backups are .json, and
-    // providers label even a .json file inconsistently - some report octet-stream, some nothing at
-    // all. A filter that hides the player's own backup is worse than one that shows too much. The
+    // Deliberately not filtered by type: Android doesn't know .sffx2, and
+    // providers label one inconsistently - some report octet-stream, some nothing at all. A filter that hides the player's own backup is worse than one that shows too much. The
     // file's contents are validated on read.
     val restoreLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.OpenDocument()

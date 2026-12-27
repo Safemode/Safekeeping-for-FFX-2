@@ -49,9 +49,8 @@ fun contentSource(resolver: ContentResolver, uri: Uri): BackupSource = BackupSou
 
 /**
  * The most a restore will read. The picker isn't filtered by type (see the Settings screen), so a
- * video picked by mistake would otherwise be read whole into memory. A route carrying every
- * character's path across the full grid is about 200 KB in a backup, so this still fits a library
- * of around a hundred of them on top of everything else.
+ * video picked by mistake would otherwise be read whole into memory. A backup with every entry in the
+ * app ticked and starred is under 1 MB, so this leaves plenty of room.
  */
 const val MAX_BACKUP_BYTES = 20 * 1024 * 1024
 

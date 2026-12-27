@@ -61,4 +61,34 @@ class HomeCardOrderTest {
             routesOf(HomeViewModel.orderCards(cards, listOf("gone", "b", "also_gone", "a")))
         )
     }
+
+    private val default = listOf("a", "b", "x", "c")
+
+    @Test
+    fun aListThisVersionLeavesOutKeepsItsPlace() {
+        assertEquals(
+            listOf("c", "x", "b", "a"),
+            HomeViewModel.fullOrder(listOf("c", "b", "a"), saved = listOf("a", "x", "b", "c"), default)
+        )
+        // Never reordered before: the place to keep is the one the drawer gives it.
+        assertEquals(
+            listOf("c", "b", "x", "a"),
+            HomeViewModel.fullOrder(listOf("c", "b", "a"), saved = emptyList(), default)
+        )
+    }
+
+    @Test
+    fun resettingPutsEveryListBackEvenOneThisVersionLeavesOut() {
+        assertEquals(
+            default,
+            HomeViewModel.fullOrder(listOf("a", "b", "c"), saved = listOf("x", "c", "b", "a"), default)
+        )
+    }
+
+    @Test
+    fun savingAnOrderNeverLosesOrRepeatsACard() {
+        // "gone" is a list an update removed, "new" one the saved order has never seen.
+        val saved = HomeViewModel.fullOrder(listOf("new", "c", "a", "b"), listOf("gone", "b", "a"), default)
+        assertEquals(listOf("gone", "new", "c", "x", "a", "b"), saved)
+    }
 }

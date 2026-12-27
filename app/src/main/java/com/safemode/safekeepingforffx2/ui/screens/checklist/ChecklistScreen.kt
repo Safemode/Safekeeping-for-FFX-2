@@ -218,25 +218,26 @@ fun ChecklistScreen(
         }
     }
 
+    // Whether the link this list was opened with has been followed. Saved, so that a rotation keeps the
+    // player's place, open groups and character instead of following the same link again.
+    var focusApplied by rememberSaveable(focusItemId) { mutableStateOf(false) }
+
     // The item a link opened the list on stays in view even when found items are hidden, or the
-    // link would land on nothing.
+    // link would land on nothing. An ability only one character has needs that character on screen too.
     LaunchedEffect(focusItemId) {
-        focusItemId?.let(viewModel::reveal)
+        if (focusItemId == null || focusApplied) return@LaunchedEffect
+        viewModel.reveal(focusItemId)
+        category.items.firstOrNull { it.id == focusItemId }
+            ?.characters?.firstOrNull()?.let(viewModel::setCharacter)
     }
 
     // The same goes for a link into a closed group. Not on every load after that, so the player can
     // close it again.
     val focusSection = state.items.firstOrNull { it.id == focusItemId }?.section
     LaunchedEffect(focusItemId, focusSection) {
-        if (focusSection != null) {
+        if (focusSection != null && !focusApplied) {
             savedOpenSections = (savedOpenSections.orEmpty() + focusSection).distinct()
         }
-    }
-
-    // A link to an ability only one character has needs that character on screen first.
-    LaunchedEffect(focusItemId) {
-        val target = category.items.firstOrNull { it.id == focusItemId } ?: return@LaunchedEffect
-        target.characters?.firstOrNull()?.let(viewModel::setCharacter)
     }
 
     // Waits until the item is actually among the rows - the reveal above lands a moment after the
@@ -246,7 +247,6 @@ fun ChecklistScreen(
         rows.indexOfFirst { it is ChecklistRow.Entry && it.item.id == focusItemId }
     }
     val focusReady = !state.isLoading && focusIndex >= 0
-    var focusApplied by remember(focusItemId) { mutableStateOf(false) }
     LaunchedEffect(focusItemId, focusReady) {
         if (!focusReady || focusApplied) return@LaunchedEffect
         val target = focusItemId ?: return@LaunchedEffect

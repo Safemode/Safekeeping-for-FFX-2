@@ -36,9 +36,8 @@ interface SortOption {
 }
 
 /**
- * The order picker: a pill showing what you are looking at, tapped to swap it. Built like the Sphere
- * Grid's grid picker so the two read as the same control, and shared across screens so a list that
- * gains a second order doesn't invent a third way of offering it.
+ * The order picker: a pill showing what you are looking at, tapped to swap it. Shared
+ * across screens so a list that gains a second order doesn't invent another way of offering it.
  *
  * Sized to sit inside a header row without stretching it, which is why the pill carries only the
  * label. The list underneath removes any doubt anyway - its headers say which order you are in at a
