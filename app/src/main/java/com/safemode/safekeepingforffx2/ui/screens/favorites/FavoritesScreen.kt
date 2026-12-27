@@ -65,7 +65,7 @@ private fun favoriteRows(
  * Everything starred anywhere in the app, either grouped under the list it came from or in the order
  * it was starred.
  *
- * A shortlist rather than a sixth tracker: a row here says what it is and takes you to it, and the
+ * A shortlist rather than one more tracker: a row here says what it is and takes you to it, and the
  * counting stays in the list that owns it. A row leads somewhere rather than toggling, so the same tap
  * means the same thing on every screen; ticking an item off from here has a checkbox of its own,
  * which writes to the list it belongs to.

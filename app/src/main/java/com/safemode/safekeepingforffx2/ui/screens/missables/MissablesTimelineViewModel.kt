@@ -149,7 +149,13 @@ class MissablesTimelineViewModel(
                 present.map { category ->
                     checklistRepository.observeCategoryEverywhere(category).map { items ->
                         items.map {
-                            TimelineItem(category.id, category.label, it, canTick = !category.perCharacter)
+                            // A badge such as "Pair 1" says nothing without its group beside it.
+                            val item = if (it.tag != null && it.section != it.storyStage?.label) {
+                                it.copy(group = it.section)
+                            } else {
+                                it
+                            }
+                            TimelineItem(category.id, category.label, item, canTick = !category.perCharacter)
                         }
                     }
                 }

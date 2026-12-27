@@ -133,6 +133,15 @@ fun ChecklistItemRow(
                         Text(it)
                     }
                 }
+                item.group?.let {
+                    Badge(
+                        containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                        modifier = Modifier.padding(start = 8.dp)
+                    ) {
+                        Text(it)
+                    }
+                }
                 item.tag?.let {
                     Badge(
                         containerColor = MaterialTheme.colorScheme.secondaryContainer,

@@ -19,6 +19,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
@@ -178,9 +179,19 @@ class HomeViewModel(
             )
         )
 
-    /** Persists a new card order. Called once, on leaving edit mode, not on every drag. */
+    /** [defaultOrder] without the screens that have no card. */
+    private val defaultCardOrder: List<String> =
+        categories.mapTo(HashSet()) { it.id }.let { cards -> defaultOrder.filter { it in cards } }
+
+    /**
+     * Persists a new card order. Called once, on leaving edit mode, not on every drag. [order] holds
+     * only the cards that were on screen; see [fullOrder] for the rest.
+     */
     fun setHomeOrder(order: List<String>) {
-        viewModelScope.launch { settingsRepository.setHomeOrder(order) }
+        viewModelScope.launch {
+            val saved = settingsRepository.homeOrder.first()
+            settingsRepository.setHomeOrder(fullOrder(order, saved, defaultCardOrder))
+        }
     }
 
     /** Persists which cards are hidden. Called once, on leaving edit mode. */
@@ -206,6 +217,26 @@ class HomeViewModel(
             return cards.sortedBy { position[it.route] ?: Int.MAX_VALUE }
         }
 
+
+        /**
+         * [shown], the order the player just arranged, with the lists their game version leaves out
+         * put back in the places they had. Without them, editing Home on the original release would
+         * send the International lists to the end after switching back.
+         *
+         * Cards arranged in the [default] order put every list back in it, so Reset means the same
+         * thing on either version.
+         */
+        internal fun fullOrder(
+            shown: List<String>,
+            saved: List<String>,
+            default: List<String>
+        ): List<String> {
+            val present = shown.toSet()
+            if (shown == default.filter { it in present }) return default
+            val next = shown.iterator()
+            val merged = (saved + default).distinct().map { if (it in present) next.next() else it }
+            return merged + next.asSequence()
+        }
 
         fun factory(
             categories: List<ChecklistCategory>,

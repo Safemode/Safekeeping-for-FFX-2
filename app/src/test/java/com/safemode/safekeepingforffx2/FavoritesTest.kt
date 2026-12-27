@@ -1,9 +1,11 @@
 package com.safemode.safekeepingforffx2
 
+import com.safemode.safekeepingforffx2.data.reference.CampaignReplies
 import com.safemode.safekeepingforffx2.data.reference.CrimsonSpheres
 import com.safemode.safekeepingforffx2.data.reference.DressphereAbilities
 import com.safemode.safekeepingforffx2.data.reference.GarmentGrids
 import com.safemode.safekeepingforffx2.data.reference.StoryCompletion
+import com.safemode.safekeepingforffx2.data.reference.Walkthrough
 import com.safemode.safekeepingforffx2.data.repository.FavoritesRepository
 import com.safemode.safekeepingforffx2.domain.ChecklistItem
 import com.safemode.safekeepingforffx2.domain.asListedItem
@@ -87,11 +89,20 @@ class FavoritesTest {
     fun `outside its list an entry wears the group it came from`() {
         val ability = DressphereAbilities.items.first()
         val listed = ability.asListedItem(isChecked = true)
-        assertEquals(ability.section, listed.tag)
+        assertEquals(ability.section, listed.group)
         assertNull(listed.section)
         assertTrue(listed.isChecked)
 
-        // A story scene already has its percentage there, and a stage name would be too long for a badge.
-        assertEquals("+0.2%", StoryCompletion.items.first { it.tenths == 2 }.asListedItem(false).tag)
+        // An entry with a badge of its own keeps it, next to the group.
+        val reply = CampaignReplies.items.first { it.tag == "Both" }.asListedItem(false)
+        assertEquals("Chapter 1 - Besaid Island", reply.group)
+        assertEquals("Both", reply.tag)
+    }
+
+    @Test
+    fun `an entry grouped by story stage gives its chapter`() {
+        (Walkthrough.items + StoryCompletion.items).forEach {
+            assertEquals(it.id, "Chapter ${it.storyStage!!.chapter}", it.asListedItem(false).group)
+        }
     }
 }
